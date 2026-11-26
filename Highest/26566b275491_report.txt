@@ -3,8 +3,8 @@
 PONKFIGURATOR PRO — Export Report — Highest
 ======================================================================
 File: E:\URBANIA\EXPORT_LWB\Highest\26566b275491.gltf
-Generated: 2026-11-20 21:51:03
-Total size (this .gltf + its .bin + every texture file): 43.38 MB
+Generated: 2026-11-26 19:16:47
+Total size (this .gltf + its .bin + every texture file): 44.44 MB
 
 ======================================================================
 EXPORT CONFIGURATION
@@ -35,15 +35,15 @@ None: every animated object sits under its own ANIM_ empty.
 SIZE BREAKDOWN (approximate — see notes)
 ======================================================================
 Geometry (vertex/index buffers): 0 B
-Textures (loose files, External Textures mode):    20.77 MB
-Unaccounted (other bufferViews): 22.05 MB  — sparse accessor data, custom extensions, etc.; not a bug, just outside this report's simple split
+Textures (loose files, External Textures mode):    21.73 MB
+Unaccounted (other bufferViews): 22.14 MB  — sparse accessor data, custom extensions, etc.; not a bug, just outside this report's simple split
 Note: split is by bufferView/file reference (accessor->geometry, image->texture) — an approximation, not an exact byte-by-byte accounting.
 
 ======================================================================
 GEOMETRY
 ======================================================================
-Meshes: 423   Primitives: 514
-Triangles: 4,448,186   Vertices: 4,139,196
+Meshes: 426   Primitives: 517
+Triangles: 4,487,636   Vertices: 4,159,500
 Draco compression: ACTIVE
 
 ======================================================================
@@ -56,30 +56,29 @@ Carpaint_Clearcoat                       image/jpeg   unknown      1024x1024  au
 Carpaint_Normal                          image/ktx2   unknown      1024x1024    11      1.09 MB      1.33 MB
 Tex_GROUNDSHADOW_1                       image/png    sRGB          1024x501  auto      37.2 KB      2.61 MB
 Tex_GROUNDSHADOW_2                       image/png    sRGB          1024x501  auto      41.9 KB      2.61 MB
-Group_002_ao                             image/ktx2   unknown      1024x1024    11      86.4 KB      1.33 MB
+Image_2.001                              image/ktx2   unknown      2048x2048    12      4.26 MB      5.33 MB
+Group_002_ao                             image/ktx2   unknown      1024x1024    11      87.3 KB      1.33 MB
 Group_005_ao                             image/ktx2   unknown        512x512    10      33.3 KB     341.3 KB
-Group_003_ao                             image/ktx2   unknown        512x512    10      36.3 KB     341.3 KB
+Group_006_ao                             image/ktx2   unknown      2048x2048    12     244.1 KB      5.33 MB
 Group_ao                                 image/ktx2   unknown      1024x1024    11     107.9 KB      1.33 MB
 Image_21                                 image/ktx2   unknown        512x512    10       5.9 KB     341.3 KB
 Image_18                                 image/ktx2   unknown      1024x1024    11      22.9 KB      1.33 MB
 Image_19                                 image/ktx2   unknown      1024x1024    11      57.7 KB      1.33 MB
-CARPET_ao                                image/ktx2   unknown      1024x1024    11      23.1 KB      1.33 MB
 Image_55                                 image/ktx2   unknown        512x512    10       9.7 KB     341.3 KB
 Image_56                                 image/ktx2   unknown      1024x1024    11      63.5 KB      1.33 MB
 FIRE_EXTINGUISHER_ao                     image/ktx2   unknown      1024x1024    11      72.1 KB      1.33 MB
-FOOTSTEP_ao                              image/ktx2   unknown      1024x1024    11      85.3 KB      1.33 MB
+FOOTSTEP_ao                              image/ktx2   unknown      1024x1024    11      83.1 KB      1.33 MB
 Front_Alloy_004_ao                       image/ktx2   unknown      1024x1024    11      61.2 KB      1.33 MB
 Image_38                                 image/ktx2   unknown        512x512    10      47.4 KB     341.3 KB
-Image_39                                 image/ktx2   unknown      1024x1024    11      96.9 KB      1.33 MB
+Image_39                                 image/ktx2   unknown      1024x1024    11     753.3 KB      1.33 MB
 Front_Tyre005_006_ao                     image/ktx2   unknown      1024x1024    11      72.9 KB      1.33 MB
-Image_40                                 image/ktx2   unknown      1024x1024    11      16.8 KB      1.33 MB
 Image                                    image/ktx2   unknown            4x4     3        451 B         21 B
-Interior_Body_001_ao                     image/ktx2   unknown      2048x2048    12     336.8 KB      5.33 MB
+Interior_Body_001_ao                     image/ktx2   unknown      2048x2048    12     336.1 KB      5.33 MB
 leather_red_02_rough_1k                  image/ktx2   unknown      1024x1024    11    1013.0 KB      1.33 MB
 Image_4                                  image/ktx2   unknown        512x512    10      48.4 KB     341.3 KB
 Interior_Body_003_ao                     image/ktx2   unknown        512x512    10      39.1 KB     341.3 KB
 leather_red_02_nor_gl_1k                 image/ktx2   unknown      1024x1024    11      1.10 MB      1.33 MB
-LWB_ROOF_01_00_ao                        image/ktx2   unknown      2048x2048    12      63.2 KB      5.33 MB
+LWB_ROOF_01_00_ao                        image/ktx2   unknown      2048x2048    12      61.4 KB      5.33 MB
 ROOF_FABRIC_TILE_ONE                     image/ktx2   unknown        512x512    10      43.8 KB     341.3 KB
 Group_001_ao                             image/ktx2   unknown      1024x1024    11      80.0 KB      1.33 MB
 Object127817_ao                          image/ktx2   unknown      2048x2048    12     211.4 KB      5.33 MB
@@ -88,8 +87,9 @@ FRONT_STICKER_SPEC                       image/ktx2   unknown        256x256    
 Image_61                                 image/ktx2   unknown        512x512    10       8.5 KB     341.3 KB
 Fabric01_1K_Normal                       image/ktx2   unknown      1024x1024    11     150.0 KB      1.33 MB
 Rack_Black_ao                            image/ktx2   unknown      1024x1024    11      71.1 KB      1.33 MB
+Normal_GrainedPlastic                    image/ktx2   unknown        740x740    10      90.4 KB     713.0 KB
 Rack_Black017_ao                         image/ktx2   unknown        512x512    10      36.9 KB     341.3 KB
-Rack_White_ao                            image/ktx2   unknown      1024x1024    11      68.3 KB      1.33 MB
+Rack_White_ao                            image/ktx2   unknown      1024x1024    11      70.0 KB      1.33 MB
 Image_41                                 image/ktx2   unknown        256x256     9      10.0 KB      85.3 KB
 Image_47                                 image/ktx2   unknown        512x512    10      26.8 KB     341.3 KB
 Image_48                                 image/ktx2   unknown        512x512    10      19.1 KB     341.3 KB
@@ -102,7 +102,6 @@ CAB_DOOR_RH_ao                           image/ktx2   unknown      1024x1024    
 Opacity                                  image/png    sRGB         1024x1024  auto      98.8 KB      5.33 MB
 Object089_ao                             image/ktx2   unknown      1024x1024    11      66.6 KB      1.33 MB
 Image_20                                 image/ktx2   unknown      1024x1024    11     128.0 KB      1.33 MB
-Image_2.001                              image/ktx2   unknown      2048x2048    12      4.26 MB      5.33 MB
 Image_57                                 image/ktx2   unknown      2048x2048    12     271.0 KB      5.33 MB
 Image_42                                 image/ktx2   unknown        512x512    10       1.7 KB     341.3 KB
 Image_54                                 image/jpeg   sRGB          2048x742  auto     116.6 KB      7.73 MB
@@ -114,8 +113,6 @@ Steering_001_ao                          image/ktx2   unknown      1024x1024    
 Steering_002_ao                          image/ktx2   unknown      1024x1024    11      98.5 KB      1.33 MB
 Steering_003_ao                          image/ktx2   unknown      1024x1024    11      74.3 KB      1.33 MB
 Steering_004_ao                          image/ktx2   unknown      1024x1024    11      67.4 KB      1.33 MB
-Normal_GrainedPlastic                    image/ktx2   unknown        740x740    10      90.4 KB     713.0 KB
-Image_53                                 image/ktx2   unknown      1024x1024    11     121.3 KB      1.33 MB
 Object127784_002_ao                      image/ktx2   unknown      2048x2048    12     337.4 KB      5.33 MB
 Image_29.001                             image/ktx2   unknown      2048x2048    12     107.1 KB      5.33 MB
 Image_31                                 image/ktx2   unknown      2048x2048    12     647.1 KB      5.33 MB
@@ -138,23 +135,27 @@ Open_body_144_ao                         image/ktx2   unknown      1024x1024    
 SEATSYSTEMAO_ao                          image/ktx2   unknown      1024x1024    11      98.2 KB      1.33 MB
 SEAT_SYSTEM_TWIN_PASSENGER_RECLINE_SEAT_ image/ktx2   unknown      1024x1024    11     113.4 KB      1.33 MB
 Seat_Accesories_2_001_ao                 image/ktx2   unknown      1024x1024    11     136.3 KB      1.33 MB
+Image_53                                 image/ktx2   unknown      1024x1024    11     121.3 KB      1.33 MB
+LIGHT                                    image/png    sRGB          1672x941  auto     141.4 KB      8.00 MB
+Plane_005_ao                             image/ktx2   unknown        512x512    10      27.6 KB     341.3 KB
 polySurface4_001_ao                      image/ktx2   unknown      2048x2048    12     272.6 KB      5.33 MB
 Image_43                                 image/ktx2   unknown      1024x1024    11      63.7 KB      1.33 MB
 
-Estimated total VRAM for textures: 300.97 MB  (from real pixel sizes where the file could be read)
+Estimated total VRAM for textures: 311.64 MB  (from real pixel sizes where the file could be read)
 
 Texture resize pass for this file:
   Tier resize:            off
   Custom Size overrides:  21 (Group_001_ao 1024px, Group_ao 1024px, CARPET_ao 1024px, FIRE_EXTINGUISHER_ao 1024px, Front_Alloy_004_ao 1024px, Front_Tyre005_006_ao 1024px ...)
   Keep Original:          3
   Node.js pass said:      custom-size resized to 1024px; re-compressed with Draco
-  Scaled inside Blender:  21 texture(s) the Node.js pass had left too big
+  Scaled inside Blender:  20 texture(s) the Node.js pass had left too big
+  Not found in this file: 1 override name(s): CARPET_ao
 
 ======================================================================
 MATERIALS / DRAW CALLS
 ======================================================================
-Materials: 227
-Primitives (mesh x material combinations): 514
+Materials: 231
+Primitives (mesh x material combinations): 517
 Draw calls track distinct MATERIALS actually drawn, not primitive count directly — primitives sharing one material can still batch; this is an upper-bound proxy, not a live measurement.
 
 ======================================================================
@@ -221,8 +222,8 @@ Categories: 1   Options: 3
 ======================================================================
 CAMERAS
 ======================================================================
-Zoom range: 5.619 - 11.469
-Floor Z: 0.187   Roof Z: None
+Zoom range: 6.783 - 11.469
+Floor Z: 1.2271   Roof Z: None
 Static cameras: 4  (Free: 1, Locked: 3)
   - DASHCAM  [zoom_pan]
   - FREECAM  [free]
