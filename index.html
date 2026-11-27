@@ -16,7 +16,7 @@
 :root{--bg:#0a0a0b;--panel:#101013;--border:#1c1c22;--accent:#c8a96e;--a2:#4a8cff;--ok:#4caf7d;--hot:#ff6b35;--cam:#9b59b6;--text:#e2ddd6;--muted:#52526a;--pw:300px}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif}
-canvas{display:block}
+canvas{display:block;touch-action:none;-webkit-user-select:none;user-select:none}
 
 #wce-ui-stage{position:fixed;left:0;top:0;width:100%;height:100%;z-index:6;transform-origin:0 0;pointer-events:none}
 :where(#wce-ui-stage)>*{pointer-events:auto}
@@ -2625,25 +2625,50 @@ canvas.addEventListener('wheel',function(ev){
   ev.preventDefault();
   _wceLookZoomSet(_wceLookZoom*Math.exp(-ev.deltaY*(ev.deltaMode===1?0.05:0.0015)));
 },{passive:false});
-const _wcePtrs=new Map(); let _wcePinchD=0;
-function _wcePinchDist(){ const a=Array.from(_wcePtrs.values()); return Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]); }
+const _wcePtrs=new Map(); let _wcePinchD=0, _wcePinching=false, _wceRotateBeforePinch=true;
+function _wcePinchDist(){ const a=Array.from(_wcePtrs.values()); return a.length>=2 ? Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]) : 0; }
+function _wcePinchStart(){
+  if(_wcePinching || _wcePtrs.size!==2 || !_wceLookZoomActive()) return;
+  _wcePinching=true;
+  _wceRotateBeforePinch=ctrl.enableRotate;
+  _wcePinchD=_wcePinchDist();
+  // Stop OrbitControls from interpreting the two-finger gesture as an orbit.
+  ctrl.enableRotate=false;
+  requestRender(300);
+}
 canvas.addEventListener('pointerdown',function(ev){
   if(ev.pointerType!=='touch') return;
   _wcePtrs.set(ev.pointerId,[ev.clientX,ev.clientY]);
-  if(_wcePtrs.size===2) _wcePinchD=_wcePinchDist();
-});
+  if(_wcePtrs.size===2) _wcePinchStart();
+},{capture:true});
 canvas.addEventListener('pointermove',function(ev){
   if(!_wcePtrs.has(ev.pointerId)) return;
   _wcePtrs.set(ev.pointerId,[ev.clientX,ev.clientY]);
   if(_wcePtrs.size===2 && _wceLookZoomActive()){
+    if(!_wcePinching) _wcePinchStart();
     const d=_wcePinchDist();
-    if(_wcePinchD>1 && d>1) _wceLookZoomSet(_wceLookZoom*(d/_wcePinchD));
+    if(_wcePinching && _wcePinchD>1 && d>1){
+      ev.preventDefault();
+      _wceLookZoomSet(_wceLookZoom*(d/_wcePinchD));
+    }
     _wcePinchD=d;
   }
-});
-function _wcePtrEnd(ev){ _wcePtrs.delete(ev.pointerId); _wcePinchD=0; }
-canvas.addEventListener('pointerup',_wcePtrEnd);
-canvas.addEventListener('pointercancel',_wcePtrEnd);
+},{capture:true,passive:false});
+function _wcePtrEnd(ev){
+  _wcePtrs.delete(ev.pointerId);
+  if(_wcePtrs.size<2) _wcePinchD=0;
+  if(_wcePtrs.size===0 && _wcePinching){
+    _wcePinching=false;
+    ctrl.enableRotate=_wceRotateBeforePinch;
+  } else if(_wcePtrs.size===1 && _wcePinching){
+    // Rebase OrbitControls cleanly when the gesture returns to one finger.
+    ctrl.enableRotate=_wceRotateBeforePinch;
+    _wcePinching=false;
+  }
+}
+canvas.addEventListener('pointerup',_wcePtrEnd,{capture:true});
+canvas.addEventListener('pointercancel',_wcePtrEnd,{capture:true});
+canvas.addEventListener('lostpointercapture',_wcePtrEnd,{capture:true});
 canvas.addEventListener('pointerdown',function(){ try{ window.focus(); }catch(_e){} });
 canvas.addEventListener('pointerenter',function(){
   if(window.parent!==window && !document.hasFocus()){ try{ window.focus(); }catch(_e){} }

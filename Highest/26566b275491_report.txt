@@ -3,7 +3,7 @@
 PONKFIGURATOR PRO — Export Report — Highest
 ======================================================================
 File: E:\URBANIA\EXPORT_LWB\Highest\26566b275491.gltf
-Generated: 2026-11-27 23:39:59
+Generated: 2026-11-28 00:51:48
 Total size (this .gltf + its .bin + every texture file): 48.65 MB
 
 ======================================================================
