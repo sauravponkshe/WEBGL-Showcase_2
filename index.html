@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <script>if(innerWidth<768)document.documentElement.classList.add('wce-narrow')</script>
 <title>3D Configurator</title>
-<meta name="application-name" content="3D Configurator"/>
-<meta name="apple-mobile-web-app-title" content="3D Configurator"/>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600&family=Inconsolata:wght@300;400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -271,2051 +268,186 @@ import {SMAAPass}        from 'three/addons/postprocessing/SMAAPass.js';
 import {OutputPass}      from 'three/addons/postprocessing/OutputPass.js';
 import {XREstimatedLight} from 'three/addons/webxr/XREstimatedLight.js';
 RectAreaLightUniformsLib.init();
-const CFG = {
-  "config_warnings": [],
-  "containers": {
-    "BODYPAINT": [
-      "CARPAINT_METALLIC_1_GLTF",
-      "CARPAINT_METALLIC_2_GLTF",
-      "CARPAINT_METALLIC_3_GLTF",
-      "CARPAINT_METALLIC_1_GLTF.002",
-      "CARPAINT_METALLIC_1_GLTF.003"
-    ],
-    "BODYPAINTWITHAO": [
-      "CARPAINT_METALLIC_1_GLTF.001",
-      "CARPAINT_METALLIC_2_GLTF.001",
-      "CARPAINT_METALLIC_3_GLTF.001"
-    ],
-    "LIGHT": [
-      "Orange.001",
-      "Orange_Blinkers"
-    ],
-    "SIDE_LIGHT": [
-      "GLASS_4_GLTF.002",
-      "Orange_Blinkers"
-    ],
-    "REAR_INDICATOR": [
-      "GLASS_4_GLTF",
-      "Orange_Blinkers.001"
-    ],
-    "HEADLAMP_INDICATOR": [
-      "Material.003",
-      "Orange_Blinkers.001"
-    ]
-  },
-  "render_priority": {},
-  "render_priority_dynamic_groups": [],
-  "containers_all": {
-    "BODYPAINT": [
-      "CARPAINT_METALLIC_1_GLTF",
-      "CARPAINT_METALLIC_2_GLTF",
-      "CARPAINT_METALLIC_3_GLTF",
-      "CARPAINT_METALLIC_1_GLTF.002",
-      "CARPAINT_METALLIC_1_GLTF.003"
-    ],
-    "BODYPAINTWITHAO": [
-      "CARPAINT_METALLIC_1_GLTF.001",
-      "CARPAINT_METALLIC_2_GLTF.001",
-      "CARPAINT_METALLIC_3_GLTF.001"
-    ],
-    "LIGHT": [
-      "Orange.001",
-      "Orange_Blinkers"
-    ],
-    "SIDE_LIGHT": [
-      "GLASS_4_GLTF.002",
-      "Orange_Blinkers"
-    ],
-    "REAR_INDICATOR": [
-      "GLASS_4_GLTF",
-      "Orange_Blinkers.001"
-    ],
-    "HEADLAMP_INDICATOR": [
-      "Material.003",
-      "Orange_Blinkers.001"
-    ]
-  },
-  "color_selector": {
-    "items": []
-  },
-  "mat_colors": {
-    "CARPAINT_METALLIC_3_GLTF": {
-      "color": [
-        0.008568127639591694,
-        0.014443841762840748,
-        0.026241226121783257
-      ],
-      "metallic": 0.3776,
-      "roughness": 0.5,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.0498
-    },
-    "GLASS_4_GLTF.002": {
-      "color": [
-        0.22691115736961365,
-        0.22691115736961365,
-        0.22691115736961365
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.0,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 1.0,
-      "ior": 4.45,
-      "specularIntensity": 0.5
-    },
-    "CARPAINT_METALLIC_3_GLTF.001": {
-      "color": [
-        0.008568127639591694,
-        0.014443841762840748,
-        0.026241226121783257
-      ],
-      "metallic": 0.3776,
-      "roughness": 0.0,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.126,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.0498
-    },
-    "Orange_Blinkers.001": {
-      "color": [
-        0.8069524765014648,
-        0.3139888048171997,
-        0.0
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        0.8069524765014648,
-        0.3139888048171997,
-        0.0
-      ],
-      "emissiveIntensity": 15.0,
-      "clearcoat": 0.0,
-      "clearcoatRoughness": 0.03,
-      "sheen": 0.0,
-      "sheenRoughness": 0.5,
-      "transmission": 1.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "Orange.001": {
-      "color": [
-        0.8057554364204407,
-        0.3130273222923279,
-        0.0
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.0,
-      "clearcoatRoughness": 0.03,
-      "sheen": 0.0,
-      "sheenRoughness": 0.5,
-      "transmission": 1.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "GLASS_4_GLTF": {
-      "color": [
-        0.02809673361480236,
-        0.02809673361480236,
-        0.02809673361480236
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.2054,
-      "clearcoatRoughness": 0.0,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 1.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "CARPAINT_METALLIC_1_GLTF.001": {
-      "color": [
-        0.051270171999931335,
-        0.048488833010196686,
-        0.0478077158331871
-      ],
-      "metallic": 0.25,
-      "roughness": 0.2,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.003,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.75
-    },
-    "CARPAINT_METALLIC_2_GLTF.001": {
-      "color": [
-        0.6583749651908875,
-        0.6583749651908875,
-        0.6583749651908875
-      ],
-      "metallic": 0.1329,
-      "roughness": 0.0,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.5,
-      "clearcoatRoughness": 0.65,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.0,
-      "specularIntensity": 0.2734
-    },
-    "CARPAINT_METALLIC_1_GLTF.003": {
-      "color": [
-        0.051269471645355225,
-        0.04518623277544975,
-        0.043735045939683914
-      ],
-      "metallic": 0.25,
-      "roughness": 0.3,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "CARPAINT_METALLIC_2_GLTF": {
-      "color": [
-        0.6583749651908875,
-        0.6583749651908875,
-        0.6583749651908875
-      ],
-      "metallic": 0.113,
-      "roughness": 0.5,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.5,
-      "clearcoatRoughness": 0.65,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.2734
-    },
-    "CARPAINT_METALLIC_1_GLTF.002": {
-      "color": [
-        0.051269471645355225,
-        0.04518623277544975,
-        0.043735045939683914
-      ],
-      "metallic": 0.25,
-      "roughness": 0.3,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "CARPAINT_METALLIC_1_GLTF": {
-      "color": [
-        0.051270171999931335,
-        0.048488833010196686,
-        0.0478077158331871
-      ],
-      "metallic": 0.25,
-      "roughness": 0.3,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "Orange_Blinkers": {
-      "color": [
-        0.8069524765014648,
-        0.3139888048171997,
-        0.0
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        0.8069524765014648,
-        0.3139888048171997,
-        0.0
-      ],
-      "emissiveIntensity": 10.0,
-      "clearcoat": 0.0,
-      "clearcoatRoughness": 0.03,
-      "sheen": 0.0,
-      "sheenRoughness": 0.5,
-      "transmission": 1.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "Material.003": {
-      "color": [
-        0.800000011920929,
-        0.800000011920929,
-        0.800000011920929
-      ],
-      "metallic": 0.0,
-      "roughness": 0.5,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 5.9,
-      "clearcoat": 0.0,
-      "clearcoatRoughness": 0.03,
-      "sheen": 0.0,
-      "sheenRoughness": 0.5,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    }
-  },
-  "mat_bc": {
-    "INFOTAINMENT SCREEN.001": {
-      "b": 3.0,
-      "c": 1.0
-    },
-    "PASS_SEAT.001": {
-      "b": 2.5,
-      "c": 1.0
-    },
-    "PERFORATION 1.001": {
-      "b": 2.5,
-      "c": 1.0
-    },
-    "DRIVER SEAT.001": {
-      "b": 2.5,
-      "c": 1.0
-    },
-    "Fabric.001": {
-      "b": 1.5,
-      "c": 1.0
-    },
-    "Material #950048.001": {
-      "b": 0.8,
-      "c": 1.02
-    },
-    "METAL_GRID_1_GLTF": {
-      "b": 3.0,
-      "c": 0.8
-    },
-    "MILKY.001": {
-      "b": 1.0,
-      "c": 1.0,
-      "ba": 1.5,
-      "bm": 1
-    },
-    "PERFORATION.001": {
-      "b": 2.5,
-      "c": 1.0
-    },
-    "TAIL_LAMP.001": {
-      "b": 1.0,
-      "c": 1.0,
-      "ba": 0.75,
-      "bm": 1,
-      "bk": [
-        0.49,
-        0.0,
-        0.0
-      ]
-    },
-    "PERFORATION 1.004": {
-      "b": 2.5,
-      "c": 1.0
-    },
-    "REAR SEAT.003": {
-      "b": 2.5,
-      "c": 1.0
-    },
-    "Orange_Blinkers": {
-      "b": 1.0,
-      "c": 1.0,
-      "ba": 2.0,
-      "bm": 1
-    },
-    "Orange_Blinkers.001": {
-      "b": 1.0,
-      "c": 1.0,
-      "ba": 2.0,
-      "bm": 1
-    }
-  },
-  "light_mat_links": [],
-  "geometry_exposed": {
-    "GEOMETRIES_INTERIOR_LIGHTS": {
-      "name": "GEOMETRIES_INTERIOR_LIGHTS",
-      "enabled": true,
-      "children": [
-        {
-          "name": "GEOMETRIES_INTERIOR_LIGHTS_ON",
-          "enabled": true,
-          "children": []
-        },
-        {
-          "name": "GEOMETRIES_INTERIOR_LIGHTS_OFF",
-          "enabled": true,
-          "children": []
-        }
-      ]
-    },
-    "GEOMETRIES_LAMPS": {
-      "name": "GEOMETRIES_LAMPS",
-      "enabled": true,
-      "children": [
-        {
-          "name": "GEOMETRIES_LAMPS_ON",
-          "enabled": true,
-          "children": []
-        },
-        {
-          "name": "GEOMETRIES_LAMPS_OFF",
-          "enabled": true,
-          "children": []
-        }
-      ]
-    }
-  },
-  "geometry_subsets": [
-    {
-      "name": "LIGHTS_ON",
-      "uid": "bce0a0cbc8534f13b8a62911b6d8746e",
-      "state": {
-        "GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_ON",
-        "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_ON",
-        "GEOMETRIES_BLINKERS": "GEOMETRIES_BLINKERS_ON"
-      }
-    },
-    {
-      "name": "LIGHTS_OFF",
-      "uid": "e900fff89c3b43b7959b549d6a431d59",
-      "state": {
-        "GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_OFF",
-        "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_OFF",
-        "GEOMETRIES_BLINKERS": "GEOMETRIES_BLINKERS_OFF"
-      }
-    }
-  ],
-  "mat_subset_categories": [
-    "PAINTS"
-  ],
-  "mat_subsets": [
-    {
-      "name": "WHITE",
-      "uid": "0dbb1c12f0fb4e2dad408420429842b6",
-      "category": "PAINTS",
-      "state": {
-        "BODYPAINT": "CARPAINT_METALLIC_2_GLTF",
-        "BODYPAINTWITHAO": "CARPAINT_METALLIC_2_GLTF.001"
-      }
-    },
-    {
-      "name": "BLUE",
-      "uid": "443ce6c179194717b9cc3fda182db324",
-      "category": "PAINTS",
-      "state": {
-        "BODYPAINT": "CARPAINT_METALLIC_3_GLTF",
-        "BODYPAINTWITHAO": "CARPAINT_METALLIC_3_GLTF.001"
-      }
-    },
-    {
-      "name": "GREY",
-      "uid": "2ffb818c7ed342beaa959ecee783f1e7",
-      "category": "PAINTS",
-      "state": {
-        "BODYPAINT": "CARPAINT_METALLIC_1_GLTF",
-        "BODYPAINTWITHAO": "CARPAINT_METALLIC_1_GLTF.001"
-      }
-    }
-  ],
-  "global_mat_sets": [],
-  "mat_animations": [
-    {
-      "source_key": "__ctr__REAR_INDICATOR",
-      "label": "REAR INDICATOR",
-      "play_mode": "cycle",
-      "transition_sec": 0.0,
-      "play_order": [
-        "GLASS_4_GLTF",
-        "Orange_Blinkers.001"
-      ],
-      "cycle": {
-        "trigger_type": "button",
-        "extra_hotspots": [],
-        "extra_images": [],
-        "start_mode": "trigger",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "pause_sec": 0.5,
-        "stop_mode": "target",
-        "stop_target": "GLASS_4_GLTF",
-        "stop_reach": "jump"
-      },
-      "step": {
-        "trigger_type": "button",
-        "extra_hotspots": [],
-        "extra_images": []
-      },
-      "source_type": "container",
-      "container": "REAR_INDICATOR"
-    },
-    {
-      "source_key": "__ctr__SIDE_LIGHT",
-      "label": "SIDE LIGHT",
-      "play_mode": "cycle",
-      "transition_sec": 0.0,
-      "play_order": [
-        "GLASS_4_GLTF.002",
-        "Orange_Blinkers"
-      ],
-      "cycle": {
-        "trigger_type": "button",
-        "extra_hotspots": [],
-        "extra_images": [],
-        "start_mode": "trigger",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "pause_sec": 0.5,
-        "stop_mode": "target",
-        "stop_target": "GLASS_4_GLTF.002",
-        "stop_reach": "jump"
-      },
-      "step": {
-        "trigger_type": "button",
-        "extra_hotspots": [],
-        "extra_images": []
-      },
-      "source_type": "container",
-      "container": "SIDE_LIGHT"
-    },
-    {
-      "source_key": "__ctr__HEADLAMP_INDICATOR",
-      "label": "HEADLAMP INDICATOR",
-      "play_mode": "cycle",
-      "transition_sec": 0.0,
-      "play_order": [
-        "Material.003",
-        "Orange_Blinkers.001"
-      ],
-      "cycle": {
-        "trigger_type": "button",
-        "extra_hotspots": [],
-        "extra_images": [],
-        "start_mode": "trigger",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "pause_sec": 0.5,
-        "stop_mode": "target",
-        "stop_target": "Material.003",
-        "stop_reach": "jump"
-      },
-      "step": {
-        "trigger_type": "button",
-        "extra_hotspots": [],
-        "extra_images": []
-      },
-      "source_type": "container",
-      "container": "HEADLAMP_INDICATOR"
-    }
-  ],
-  "sounds": [],
-  "geo_animations": [],
-  "area_lights": [],
-  "light_shadows": {},
-  "light_intensity_divisors": {},
-  "light_mobile_flags": {},
-  "ocean": {
-    "enabled": false
-  },
-  "post_process": {
-    "bloom_override": {
-      "desktop": {
-        "enabled": true,
-        "res": "full",
-        "type": "material",
-        "match_size": true,
-        "ref_width": 1920
-      },
-      "phone": {
-        "enabled": true,
-        "res": "half",
-        "type": "material",
-        "match_size": true,
-        "ref_width": 1920
-      }
-    },
-    "noise": {
-      "enabled": false,
-      "amount": 0.05,
-      "disable_below_medium": false
-    },
-    "vignette": {
-      "enabled": false,
-      "intensity": 0.5,
-      "softness": 0.5,
-      "disable_below_medium": false
-    },
-    "dof": {
-      "enabled": false,
-      "focus_distance": 5.0,
-      "aperture": 0.02,
-      "max_blur": 0.01,
-      "disable_below_medium": false
-    },
-    "ssao": {
-      "enabled": false,
-      "intensity": 1.0,
-      "blur": 1.0,
-      "reach": 0.1,
-      "min_distance": 0.001,
-      "max_distance": 0.15,
-      "disable_below_medium": false,
-      "excluded_objects": []
-    },
-    "tsao": {
-      "enabled": false,
-      "intensity": 1.0,
-      "reach": 0.2,
-      "bias": 0.01,
-      "blur": 1.0,
-      "smoothing": 0.9,
-      "quality": "MEDIUM",
-      "resolution": "FULL",
-      "normals": "DEPTH",
-      "idle_aa": true,
-      "disable_below_medium": false,
-      "excluded_objects": []
-    },
-    "aa": {
-      "enabled": true,
-      "desktop_method": "MSAA_FXAA",
-      "mobile_method": "FXAA",
-      "fallback_method": "FXAA",
-      "msaa_samples": 4,
-      "msaa_max_pixel_ratio": 1.5,
-      "idle_enabled": true,
-      "idle_frames": 16,
-      "idle_delay_ms": 500,
-      "idle_mobile": true,
-      "snapshot_max_quality": true,
-      "lowend_downgrade": true,
-      "phone_downgrade": false
-    },
-    "filters": [
-      {
-        "name": "Normal",
-        "filter_type": "NORMAL",
-        "intensity": 1.0,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Black & White",
-        "filter_type": "BW",
-        "intensity": 0.5,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Dramatic",
-        "filter_type": "DRAMATIC",
-        "intensity": 0.1,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Pastel",
-        "filter_type": "PASTEL",
-        "intensity": 0.5,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Noir",
-        "filter_type": "NOIR",
-        "intensity": 0.5,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Cross Process",
-        "filter_type": "CROSS_PROCESS",
-        "intensity": 1.0,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Custom",
-        "filter_type": "CUSTOM",
-        "intensity": 1.0,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.1528,
-        "brightness": 0.0
-      }
-    ],
-    "active_filter_index": -1
-  },
-  "mat_name_map": {},
-  "default_geo_state": {
-    "GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_OFF",
-    "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_OFF",
-    "GEOMETRIES_BLINKERS": "GEOMETRIES_BLINKERS_OFF"
-  },
-  "default_variant": null,
-  "default_global_set": null,
-  "default_mat_subsets": [
-    {
-      "name": "GREY",
-      "category": "PAINTS"
-    }
-  ],
-  "default_sound_on": true,
-  "startup_sound_yield": false,
-  "startup_sound_resume": true,
-  "startup_sound_resume_delay": 0.5,
-  "default_presentation": false,
-  "startup_sound_loop": false,
-  "startup_sound": "",
-  "camera": {
-    "orbit_damping": 0.25,
-    "zoom_min": 4.883,
-    "zoom_max": 11.878,
-    "zoom_min_offset": [
-      0.0,
-      -0.0
-    ],
-    "zoom_max_offset": [
-      0.0,
-      -0.0
-    ],
-    "floor_z": 0.9258,
-    "lock_zoom": "off",
-    "lock_zoom_phone": false,
-    "fit_on_resize": false,
-    "ref_aspect": 1.77778,
-    "pan": {
-      "speed": 0.3,
-      "rmb": true,
-      "return": false,
-      "return_s": 5.0,
-      "bindings": [
-        {
-          "action": "left",
-          "code": "ArrowLeft",
-          "shift": false,
-          "ctrl": true,
-          "alt": false,
-          "speed": 0.3,
-          "plane": "screen"
-        },
-        {
-          "action": "right",
-          "code": "ArrowRight",
-          "shift": false,
-          "ctrl": true,
-          "alt": false,
-          "speed": 0.3,
-          "plane": "screen"
-        },
-        {
-          "action": "up",
-          "code": "ArrowUp",
-          "shift": false,
-          "ctrl": true,
-          "alt": false,
-          "speed": 0.3,
-          "plane": "screen"
-        },
-        {
-          "action": "down",
-          "code": "ArrowDown",
-          "shift": false,
-          "ctrl": true,
-          "alt": false,
-          "speed": 0.3,
-          "plane": "screen"
-        }
-      ]
-    },
-    "focal_length_mm": 45.0,
-    "sensor_width_mm": 36.0,
-    "roof_z": null
-  },
-  "hdri": {
-    "file": "hdri/environment_1.hdr",
-    "strength": 1.0,
-    "background": false,
-    "flatten_ground": false,
-    "ground_height": -1.0,
-    "ground_radius": 25.0,
-    "ground_rotation_z": 0.0,
-    "ground_scale": 1.0,
-    "ground_offset": [
-      0.0,
-      0.0
-    ],
-    "ground_z_offset": 0.0
-  },
-  "hdris": [
-    {
-      "name": "Environment 1",
-      "uid": "e3f6ce7daa104b17af660eca9b887393",
-      "file": "hdri/environment_1.hdr",
-      "strength": 1.0,
-      "background": false,
-      "rotation_z": 90.0,
-      "flatten_ground": false,
-      "ground_height": -1.0,
-      "ground_radius": 25.0,
-      "ground_rotation_z": 0.0,
-      "ground_scale": 1.0,
-      "ground_offset": [
-        0.0,
-        0.0
-      ],
-      "ground_z_offset": 0.0,
-      "ground_hue": 0.5,
-      "ground_saturation": 1.0,
-      "ground_brightness": 0.0,
-      "ground_contrast": 0.0,
-      "ground_skybox_file": null,
-      "grade_exposure": 0.0,
-      "grade_brightness": 1.2,
-      "grade_contrast": 1.2,
-      "grade_saturation": 1.1,
-      "grade_bloom": 0.1,
-      "grade_bloom_threshold": 0.95,
-      "default": true,
-      "environment": null,
-      "light": null,
-      "filter_index": -1,
-      "ambient_color": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "ambient_strength": 0.0
-    }
-  ],
-  "environment_sets": [],
-  "light_sets": [],
-  "environment_common_exists": true,
-  "light_common_exists": true,
-  "grade": {
-    "tone_mapping": "AgX",
-    "view_transform": "AgX",
-    "exposure": -1.5,
-    "ambient_intensity": 0.25,
-    "env_intensity": 1.0,
-    "env_rotation": [
-      0.0,
-      0.0,
-      90.0
-    ],
-    "env_scale": [
-      1.0,
-      1.0,
-      1.0
-    ],
-    "brightness": 0.75,
-    "contrast": 1.25,
-    "saturation": 0.9,
-    "bloom": 0.05,
-    "bloom_threshold": 0.88
-  },
-  "transitions": {
-    "mat_type": "crossfade",
-    "mat_wave_direction": "top_bottom",
-    "mat_scale_direction": "shrink",
-    "mat_flip_direction": "horizontal",
-    "mat_add_crossfade": false,
-    "geometry": true,
-    "mat_sec": 0.3,
-    "geo_sec": 0.0
-  },
-  "mat_category_transition_overrides": {},
-  "mat_container_transition_overrides": {},
-  "ar": {
-    "ios_enabled": false,
-    "android_enabled": false,
-    "geo_sets": [],
-    "mat_sets": []
-  },
-  "anim_followers": {},
-  "animations": {
-    "controls": [
-      {
-        "name": "PASS_DOOR_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:PASS_DOOR_NLA"
-      },
-      {
-        "name": "DRIVER_DOOR_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:DRIVER_DOOR_NLA"
-      },
-      {
-        "name": "FOOTSTEP_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:FOOTSTEP_NLA"
-      },
-      {
-        "name": "SLIDING_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:SLIDING_NLA"
-      },
-      {
-        "name": "RR_DOOR_RL_STEP1_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:RR_DOOR_RL_STEP1_NLA"
-      },
-      {
-        "name": "RR_DOOR_RH_STEP2_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:RR_DOOR_RH_STEP2_NLA"
-      },
-      {
-        "name": "RR_DOOR_RH_STEP1_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:RR_DOOR_RH_STEP1_NLA"
-      },
-      {
-        "name": "RR_DOOR_RL_STEP2_NLA",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:RR_DOOR_RL_STEP2_NLA"
-      },
-      {
-        "name": "HOSE_LH",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:HOSE_LH"
-      },
-      {
-        "name": "HOSE_RH",
-        "anim_type": "SCENE",
-        "states": 2,
-        "trigger": "button",
-        "hidden_ui": true,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "state_fracs": [
-          0.0,
-          1.0
-        ],
-        "playback_mode": "LOOP",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "control",
-        "id": "control:HOSE_RH"
-      }
-    ],
-    "combos": [
-      {
-        "name": "Anim Set 1",
-        "members": [
-          "PASS_DOOR_NLA",
-          "DRIVER_DOOR_NLA",
-          "FOOTSTEP_NLA",
-          "SLIDING_NLA",
-          "RR_DOOR_RL_STEP1_NLA",
-          "RR_DOOR_RH_STEP2_NLA",
-          "RR_DOOR_RH_STEP1_NLA",
-          "RR_DOOR_RL_STEP2_NLA",
-          "HOSE_LH",
-          "HOSE_RH"
-        ],
-        "trigger": "button",
-        "states": 2,
-        "state_names": [
-          "Start",
-          "End"
-        ],
-        "member_fracs": {
-          "PASS_DOOR_NLA": [
-            0.0,
-            1.0
-          ],
-          "DRIVER_DOOR_NLA": [
-            0.0,
-            1.0
-          ],
-          "FOOTSTEP_NLA": [
-            0.0,
-            1.0
-          ],
-          "SLIDING_NLA": [
-            0.0,
-            1.0
-          ],
-          "RR_DOOR_RL_STEP1_NLA": [
-            0.0,
-            1.0
-          ],
-          "RR_DOOR_RH_STEP2_NLA": [
-            0.0,
-            1.0
-          ],
-          "RR_DOOR_RH_STEP1_NLA": [
-            0.0,
-            1.0
-          ],
-          "RR_DOOR_RL_STEP2_NLA": [
-            0.0,
-            1.0
-          ],
-          "HOSE_LH": [
-            0.0,
-            1.0
-          ],
-          "HOSE_RH": [
-            0.0,
-            1.0
-          ]
-        },
-        "playback_mode": "PINGPONG",
-        "play_from_startup": false,
-        "play_from_startup_mobile": true,
-        "keep_playing": false,
-        "keep_playing_pause_sec": 1.0,
-        "extra_hotspots": [],
-        "extra_images": [],
-        "kind": "combo",
-        "id": "combo:Anim Set 1",
-        "member_ids": [
-          "control:PASS_DOOR_NLA",
-          "control:DRIVER_DOOR_NLA",
-          "control:FOOTSTEP_NLA",
-          "control:SLIDING_NLA",
-          "control:RR_DOOR_RL_STEP1_NLA",
-          "control:RR_DOOR_RH_STEP2_NLA",
-          "control:RR_DOOR_RH_STEP1_NLA",
-          "control:RR_DOOR_RL_STEP2_NLA",
-          "control:HOSE_LH",
-          "control:HOSE_RH"
-        ]
-      }
-    ],
-    "sequences": [
-      {
-        "name": "DASHCAM_GOING_IN",
-        "trigger": "image",
-        "label": "DASHCAM_GOING_IN",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "image_file": "Interior.png",
-        "image_opacity": 0.85,
-        "image_position": [
-          -1.2213,
-          0.5183,
-          1.1614
-        ],
-        "image_rotation_x": 0.0,
-        "image_rotation_y": 0.0,
-        "image_rotation_z": 0.0,
-        "image_width": 0.19,
-        "image_height": 0.19,
-        "sound": "",
-        "steps": [
-          {
-            "together": false,
-            "action_type": "flyto",
-            "action_name": "DASHCAM",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "DASHCAM",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "FIRST_ROW",
-        "trigger": "image",
-        "label": "FIRST_ROW",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "image_file": "FrontSeat.png",
-        "image_opacity": 0.85,
-        "image_position": [
-          0.8162,
-          1.2373,
-          0.5923
-        ],
-        "image_rotation_x": 0.0,
-        "image_rotation_y": 0.0,
-        "image_rotation_z": 0.0,
-        "image_width": 0.1133,
-        "image_height": 0.1133,
-        "sound": "",
-        "steps": [
-          {
-            "together": false,
-            "action_type": "flyto",
-            "action_name": "FIRSTROW",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "FIRSTROW",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "LAST_ROW",
-        "trigger": "image",
-        "label": "LAST_ROW",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "image_file": "RearSeat.png",
-        "image_opacity": 0.85,
-        "image_position": [
-          2.4311,
-          1.2867,
-          0.6467
-        ],
-        "image_rotation_x": 0.0,
-        "image_rotation_y": 0.0,
-        "image_rotation_z": 0.0,
-        "image_width": 0.1133,
-        "image_height": 0.1133,
-        "sound": "",
-        "steps": [
-          {
-            "together": false,
-            "action_type": "flyto",
-            "action_name": "REARSEAT",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "REARSEAT",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "DASHCAM_IN",
-        "trigger": "image",
-        "label": "DASHCAM_IN",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "image_file": "Interior.png",
-        "image_opacity": 0.85,
-        "image_position": [
-          -1.1257,
-          1.169,
-          0.0049
-        ],
-        "image_rotation_x": 0.0,
-        "image_rotation_y": 0.0,
-        "image_rotation_z": 0.0,
-        "image_width": 0.1133,
-        "image_height": 0.1133,
-        "sound": "",
-        "steps": [
-          {
-            "together": false,
-            "action_type": "flyto",
-            "action_name": "DASHCAM",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "DASHCAM",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "FREECAM",
-        "trigger": "image",
-        "label": "FREECAM",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "image_file": "Exterior.png",
-        "image_opacity": 0.85,
-        "image_position": [
-          -1.6765,
-          0.6274,
-          0.7004
-        ],
-        "image_rotation_x": 0.0,
-        "image_rotation_y": 0.0,
-        "image_rotation_z": 0.0,
-        "image_width": 0.1133,
-        "image_height": 0.1133,
-        "sound": "",
-        "steps": [
-          {
-            "together": false,
-            "action_type": "flyto",
-            "action_name": "FREECAM",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "FREECAM",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "LAMP_ON",
-        "trigger": "button",
-        "label": "LAMP_ON",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "sound": "",
-        "steps": [
-          {
-            "together": false,
-            "action_type": "geo_variant",
-            "action_name": "",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": [
-              {
-                "parent": "GEOMETRIES_INTERIOR_LIGHTS",
-                "child": "GEOMETRIES_INTERIOR_LIGHTS_ON",
-                "siblings": [
-                  "GEOMETRIES_INTERIOR_LIGHTS_ON",
-                  "GEOMETRIES_INTERIOR_LIGHTS_OFF"
-                ]
-              }
-            ]
-          },
-          {
-            "together": true,
-            "action_type": "geo_variant",
-            "action_name": "",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": [
-              {
-                "parent": "GEOMETRIES_LAMPS",
-                "child": "GEOMETRIES_LAMPS_ON",
-                "siblings": [
-                  "GEOMETRIES_LAMPS_ON",
-                  "GEOMETRIES_LAMPS_OFF"
-                ]
-              }
-            ]
-          },
-          {
-            "together": true,
-            "action_type": "mat_anim",
-            "action_name": "",
-            "target_name": "__ctr__REAR_INDICATOR",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "start",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          },
-          {
-            "together": true,
-            "action_type": "mat_anim",
-            "action_name": "",
-            "target_name": "__ctr__SIDE_LIGHT",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "start",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          },
-          {
-            "together": true,
-            "action_type": "mat_anim",
-            "action_name": "",
-            "target_name": "__ctr__HEADLAMP_INDICATOR",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "start",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "LAMP_OFF",
-        "trigger": "button",
-        "label": "LAMP_OFF",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "sound": "",
-        "steps": [
-          {
-            "together": false,
-            "action_type": "geo_variant",
-            "action_name": "",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": [
-              {
-                "parent": "GEOMETRIES_INTERIOR_LIGHTS",
-                "child": "GEOMETRIES_INTERIOR_LIGHTS_OFF",
-                "siblings": [
-                  "GEOMETRIES_INTERIOR_LIGHTS_ON",
-                  "GEOMETRIES_INTERIOR_LIGHTS_OFF"
-                ]
-              }
-            ]
-          },
-          {
-            "together": true,
-            "action_type": "geo_variant",
-            "action_name": "",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": [
-              {
-                "parent": "GEOMETRIES_LAMPS",
-                "child": "GEOMETRIES_LAMPS_OFF",
-                "siblings": [
-                  "GEOMETRIES_LAMPS_ON",
-                  "GEOMETRIES_LAMPS_OFF"
-                ]
-              }
-            ]
-          },
-          {
-            "together": true,
-            "action_type": "mat_anim",
-            "action_name": "",
-            "target_name": "__ctr__REAR_INDICATOR",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "stop",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          },
-          {
-            "together": true,
-            "action_type": "mat_anim",
-            "action_name": "",
-            "target_name": "__ctr__SIDE_LIGHT",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "stop",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          },
-          {
-            "together": false,
-            "action_type": "mat_anim",
-            "action_name": "",
-            "target_name": "__ctr__HEADLAMP_INDICATOR",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "stop",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "DOOR_OPEN",
-        "trigger": "button",
-        "label": "DOOR_OPEN",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "sound": "",
-        "steps": [
-          {
-            "together": true,
-            "action_type": "combo",
-            "action_name": "Anim Set 1",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 1,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      },
-      {
-        "name": "DOOR_CLOSED",
-        "trigger": "button",
-        "label": "DOOR_CLOSED",
-        "hotspot_object": "",
-        "hotspot_color": [
-          0.21,
-          0.62,
-          1.0
-        ],
-        "hotspot_scale": 0.25,
-        "mesh_trigger_objects": [],
-        "mesh_hover": null,
-        "sound": "",
-        "steps": [
-          {
-            "together": true,
-            "action_type": "combo",
-            "action_name": "Anim Set 1",
-            "target_name": "",
-            "target_uid": "",
-            "target_state": 0,
-            "sound_action": "",
-            "matgeo_action": "",
-            "playback_mode": "once",
-            "camera": "",
-            "container_name": "",
-            "container_material": "",
-            "geo_toggle_chain": []
-          }
-        ]
-      }
-    ]
-  },
-  "annotations": [],
-  "annotation_popup_style": {
-    "bgColor": "#0a0a0c",
-    "bgOpacity": 92,
-    "borderColor": "#c8a96e",
-    "borderWidth": 1,
-    "radius": 6,
-    "textColor": "#ffffff",
-    "textFontSize": 14,
-    "videoWidthPct": 26,
-    "imageWidthPct": 26,
-    "triggerMode": "hover",
-    "markerColor": "#c8a96e",
-    "markerOpacity": 100,
-    "markerBorderWidth": 2,
-    "markerGlow": 6
-  },
-  "media_items": [],
-  "anim_textures": [],
-  "page_title": "3D Configurator",
-  "page_icon": "",
-  "global_pointer": null,
-  "model_file": "Highest/26566b275491.gltf",
-  "model_token": "26566b275491",
-  "model_ext": "gltf",
-  "available_variants": [
-    "current"
-  ],
-  "cameras": {
-    "fly_duration": 1.2,
-    "zoom_min": 4.883,
-    "zoom_max": 11.878,
-    "zoom_min_offset": [
-      0.0,
-      -0.0
-    ],
-    "zoom_max_offset": [
-      0.0,
-      -0.0
-    ],
-    "turntable": {
-      "enabled": false,
-      "name": "Turntable_Camera",
-      "seconds_per_rev": 35.0,
-      "ease": {
-        "enabled": false,
-        "seconds": 1.5
-      },
-      "idle": {
-        "enabled": false,
-        "delay": 4.0,
-        "detect": "click",
-        "in_presentation": false
-      }
-    },
-    "static": [
-      {
-        "name": "DASHCAM",
-        "position": [
-          -1.0952,
-          1.169,
-          0.0049
-        ],
-        "target": [
-          -1.5501,
-          0.9614,
-          0.0092
-        ],
-        "lock": "zoom_pan",
-        "transition": "dip",
-        "fly_duration": 1.2,
-        "ease_in": false,
-        "ease_out": true,
-        "dip_duration": 0.4,
-        "hide_hotspot_dist": 0.5,
-        "hide_image_dist": 0.5,
-        "default": false,
-        "focal_length_mm": 20.0,
-        "sensor_width_mm": 36.0,
-        "look": {
-          "zoom_in": 2.0,
-          "zoom_out": 1.0
-        }
-      },
-      {
-        "name": "FREECAM",
-        "position": [
-          -10.7386,
-          1.0969,
-          5.0501
-        ],
-        "target": [
-          0.0,
-          0.5812,
-          -0.0
-        ],
-        "lock": "free",
-        "transition": "dip",
-        "fly_duration": 1.2,
-        "ease_in": false,
-        "ease_out": true,
-        "dip_duration": 0.4,
-        "hide_hotspot_dist": 0.0,
-        "hide_image_dist": 0.0,
-        "default": true,
-        "focal_length_mm": 45.0,
-        "sensor_width_mm": 36.0,
-        "hide_items": [
-          {
-            "name": "IMG_SEQUENCE_DASHCAM_IN",
-            "pos": [
-              -1.1257,
-              1.169,
-              0.0049
-            ]
-          },
-          {
-            "name": "IMG_SEQUENCE_FIRST_ROW",
-            "pos": [
-              0.8162,
-              1.2373,
-              0.5923
-            ]
-          },
-          {
-            "name": "IMG_SEQUENCE_LAST_ROW",
-            "pos": [
-              2.4311,
-              1.2867,
-              0.6467
-            ]
-          },
-          {
-            "name": "IMG_SEQUENCE_FREECAM",
-            "pos": [
-              -1.6765,
-              0.6274,
-              0.7004
-            ]
-          }
-        ],
-        "allow_pan": true
-      },
-      {
-        "name": "FIRSTROW",
-        "position": [
-          0.2961,
-          1.1354,
-          0.2081
-        ],
-        "target": [
-          -0.3042,
-          0.9507,
-          0.1661
-        ],
-        "lock": "zoom_pan",
-        "transition": "dip",
-        "fly_duration": 1.2,
-        "ease_in": false,
-        "ease_out": true,
-        "dip_duration": 0.4,
-        "hide_hotspot_dist": 0.0,
-        "hide_image_dist": 0.0,
-        "default": false,
-        "focal_length_mm": 20.0,
-        "sensor_width_mm": 36.0,
-        "hide_items": [
-          {
-            "name": "IMG_SEQUENCE_FIRST_ROW",
-            "pos": [
-              0.8162,
-              1.2373,
-              0.5923
-            ]
-          },
-          {
-            "name": "IMG_SEQUENCE_FREECAM",
-            "pos": [
-              -1.6765,
-              0.6274,
-              0.7004
-            ]
-          }
-        ],
-        "look": {
-          "zoom_in": 2.0,
-          "zoom_out": 1.0
-        }
-      },
-      {
-        "name": "REARSEAT",
-        "position": [
-          2.6414,
-          1.1638,
-          0.2841
-        ],
-        "target": [
-          -0.1274,
-          0.6553,
-          0.1679
-        ],
-        "lock": "zoom_pan",
-        "transition": "dip",
-        "fly_duration": 1.2,
-        "ease_in": false,
-        "ease_out": true,
-        "dip_duration": 0.4,
-        "hide_hotspot_dist": 0.5,
-        "hide_image_dist": 0.5,
-        "default": false,
-        "focal_length_mm": 20.0,
-        "sensor_width_mm": 36.0,
-        "hide_items": [
-          {
-            "name": "IMG_SEQUENCE_FREECAM",
-            "pos": [
-              -1.6765,
-              0.6274,
-              0.7004
-            ]
-          }
-        ],
-        "look": {
-          "zoom_in": 2.0,
-          "zoom_out": 1.0
+const PONK_ENCRYPTED = false;
+const PONK_EXTERNAL = true;
+const PONK_KEY = "";
+function _ponkHexToBytes(hex) {
+  const out = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
+  return out;
+}
+let _ponkKeyPromise = null;
+function _ponkGetKey() {
+  if (!_ponkKeyPromise) {
+    _ponkKeyPromise = crypto.subtle.importKey('raw', _ponkHexToBytes(PONK_KEY), 'AES-GCM', false, ['decrypt']);
+  }
+  return _ponkKeyPromise;
+}
+function _ponkUrl(url) {
+  return url.replace(/\.(glb|gltf|json)$/i, '.ponk');
+}
+async function _ponkFetchDecrypt(url) {
+  const resp = await fetch(url);
+  if (!resp.ok) throw new Error('PONK fetch failed: ' + url + ' (' + resp.status + ')');
+  const buf = await resp.arrayBuffer();
+  const bytes = new Uint8Array(buf);
+  const magic = String.fromCharCode(bytes[0], bytes[1], bytes[2], bytes[3]);
+  if (magic !== 'PONK') throw new Error('Bad PONK magic in ' + url + ': ' + magic);
+  const iv = bytes.subarray(4, 16);
+  const ciphertext = bytes.subarray(16);
+  const key = await _ponkGetKey();
+  return await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, ciphertext);
+}
+async function _ponkFetchJSON(url) {
+  const plaintext = await _ponkFetchDecrypt(_ponkUrl(url));
+  return JSON.parse(new TextDecoder('utf-8').decode(plaintext));
+}
+const _PONK_GLB_MAGIC = 0x46546C67;
+const _PONK_JSON_CHUNK = 0x4E4F534A;
+const _PONK_BIN_CHUNK = 0x004E4942;
+function _ponkRebuildBin(manifest, payloadBytes) {
+  const out = new Uint8Array(manifest.binLength);
+  const outView = new DataView(out.buffer);
+  let cursor = 0;
+  for (const region of manifest.regions) {
+    if (region.type === 'raw') {
+      out.set(payloadBytes.subarray(cursor, cursor + region.byteLength), region.byteOffset);
+      cursor += region.byteLength;
+    } else {
+      const { compCount, count, scale, offset, byteOffset } = region;
+      for (let vi = 0; vi < count; vi++) {
+        for (let ci = 0; ci < compCount; ci++) {
+          const q = payloadBytes[cursor] | (payloadBytes[cursor + 1] << 8);
+          const qSigned = q >= 0x8000 ? q - 0x10000 : q;
+          cursor += 2;
+          const fval = scale[ci] !== 0 ? (qSigned + 32767) * scale[ci] + offset[ci] : offset[ci];
+          outView.setFloat32(byteOffset + (vi * compCount + ci) * 4, fval, true);
         }
       }
-    ],
-    "cinematic": {
-      "sequence": [],
-      "trigger": "button"
-    },
-    "camera_sequences": [],
-    "pivot": [
-      0.0,
-      0.5812,
-      -0.0
-    ]
-  },
-  "section_view": {}
-};
+    }
+  }
+  return out;
+}
+function _ponkBuildGlbArrayBuffer(gltfJson, binBytes) {
+  const jsonStr = JSON.stringify(gltfJson);
+  let jsonBytes = new TextEncoder().encode(jsonStr);
+  const jsonPad = (4 - (jsonBytes.length % 4)) % 4;
+  if (jsonPad) {
+    const padded = new Uint8Array(jsonBytes.length + jsonPad);
+    padded.set(jsonBytes);
+    padded.fill(0x20, jsonBytes.length);
+    jsonBytes = padded;
+  }
+  const binPad = (4 - (binBytes.length % 4)) % 4;
+  let paddedBin = binBytes;
+  if (binPad) {
+    paddedBin = new Uint8Array(binBytes.length + binPad);
+    paddedBin.set(binBytes);
+  }
+  const totalLen = 12 + 8 + jsonBytes.length + (paddedBin.length ? 8 + paddedBin.length : 0);
+  const out = new ArrayBuffer(totalLen);
+  const view = new DataView(out);
+  let offset = 0;
+  view.setUint32(offset, _PONK_GLB_MAGIC, true); offset += 4;
+  view.setUint32(offset, 2, true); offset += 4;
+  view.setUint32(offset, totalLen, true); offset += 4;
+  view.setUint32(offset, jsonBytes.length, true); offset += 4;
+  view.setUint32(offset, _PONK_JSON_CHUNK, true); offset += 4;
+  new Uint8Array(out, offset, jsonBytes.length).set(jsonBytes); offset += jsonBytes.length;
+  if (paddedBin.length) {
+    view.setUint32(offset, paddedBin.length, true); offset += 4;
+    view.setUint32(offset, _PONK_BIN_CHUNK, true); offset += 4;
+    new Uint8Array(out, offset, paddedBin.length).set(paddedBin); offset += paddedBin.length;
+  }
+  return out;
+}
+function _ponkDecodeGeometry(plaintextArrayBuffer) {
+  const bytes = new Uint8Array(plaintextArrayBuffer);
+  const view = new DataView(plaintextArrayBuffer);
+  const manifestLen = view.getUint32(0, true);
+  const manifestBytes = bytes.subarray(4, 4 + manifestLen);
+  const manifest = JSON.parse(new TextDecoder('utf-8').decode(manifestBytes));
+  const payload = bytes.subarray(4 + manifestLen);
+  const binBytes = _ponkRebuildBin(manifest, payload);
+  return _ponkBuildGlbArrayBuffer(manifest.gltf, binBytes);
+}
+async function _ponkFetchModel(url) {
+  const plaintext = await _ponkFetchDecrypt(_ponkUrl(url));
+  return _ponkDecodeGeometry(plaintext);
+}
+async function _ponkFetchGltfExternal(gltfUrl, loader) {
+  const manifestPlain = await _ponkFetchDecrypt(_ponkUrl(gltfUrl));
+  const manifest = JSON.parse(new TextDecoder('utf-8').decode(manifestPlain));
+  const gltfJson = manifest.gltf;
+  const fileMap = manifest.fileMap || {};
+  const baseDir = gltfUrl.includes('/') ? gltfUrl.slice(0, gltfUrl.lastIndexOf('/') + 1) : '';
+  const urlMap = new Map();
+  const bufferUri = (gltfJson.buffers && gltfJson.buffers[0] && gltfJson.buffers[0].uri) || null;
+  if (bufferUri && fileMap[bufferUri]) {
+    const payloadPlain = await _ponkFetchDecrypt(baseDir + fileMap[bufferUri]);
+    const binBytes = _ponkRebuildBin(manifest, new Uint8Array(payloadPlain));
+    const binBlob = new Blob([binBytes], { type: 'application/octet-stream' });
+    urlMap.set(baseDir + bufferUri, URL.createObjectURL(binBlob));
+  }
+  const mimeByExt = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp' };
+  for (const img of (gltfJson.images || [])) {
+    if (!img.uri || !fileMap[img.uri]) continue;
+    const imgPlain = await _ponkFetchDecrypt(baseDir + fileMap[img.uri]);
+    const ext = img.uri.split('.').pop().toLowerCase();
+    const imgBlob = new Blob([imgPlain], { type: mimeByExt[ext] || 'application/octet-stream' });
+    urlMap.set(baseDir + img.uri, URL.createObjectURL(imgBlob));
+  }
+  loader.manager.setURLModifier((url) => urlMap.has(url) ? urlMap.get(url) : url);
+  return new Promise((resolve, reject) => {
+    loader.parse(gltfJson, baseDir, resolve, reject);
+  });
+}
+async function _wceLoadConfig(){
+  if(PONK_ENCRYPTED) return await _ponkFetchJSON('config.json');
+  const r=await fetch('config.json');
+  if(!r.ok) throw new Error('config.json not found ('+r.status+')');
+  return await r.json();
+}
+let CFG;
+try{ CFG=await _wceLoadConfig(); }
+catch(cfgErr){
+  console.error('[WCE] Could not load the configuration:',cfgErr);
+  const _lt=document.getElementById('lt'), _lb=document.getElementById('lb'), _lbw=document.getElementById('lbw');
+  if(_lt) _lt.textContent="ERROR \u2014"+' — could not load config files';
+  if(_lb){ _lb.style.setProperty('background',"#c0392b",'important'); _lb.style.setProperty('opacity','1','important'); }
+  if(_lbw){ _lbw.style.setProperty('--lbw-op','1'); _lbw.style.setProperty('opacity','1','important'); }
+  throw cfgErr;
+}
+{
+  const title=String(CFG.page_title||'').trim();
+  if(title){
+    document.title=title;
+    ['application-name','apple-mobile-web-app-title'].forEach(name=>{
+      const m=document.createElement('meta'); m.name=name; m.content=title; document.head.appendChild(m);
+    });
+  }
+  const icon=String(CFG.page_icon||'');
+  const mime={png:'image/png',ico:'image/x-icon',webp:'image/webp',svg:'image/svg+xml'}[icon.split('.').pop().toLowerCase()];
+  if(mime && !icon.includes('/') && !icon.includes(String.fromCharCode(92))){
+    const addLink=(rel,type)=>{
+      const l=document.createElement('link'); l.rel=rel; if(type) l.type=type; l.href=icon; document.head.appendChild(l);
+    };
+    addLink('icon',mime);
+    if(mime==='image/png') addLink('apple-touch-icon');
+  }
+}
 const WCE_LIGHT_INTENSITY_DIVISOR = 1000;
 const _wceIsMobileView = () => window.matchMedia("(hover:none) and (pointer:coarse)").matches;
 const WCE_OVERLAYS = /*WCE_OVERLAYS_START*/[{"kind": "color", "image": "", "imageScale": 100, "x": 23.8961, "y": 47.1474, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "LIGHTS ON", "type": "geo_subset", "name": "LIGHTS_ON", "uid": "bce0a0cbc8534f13b8a62911b6d8746e", "state": {"GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_ON", "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_ON"}, "color": "#ffffff", "id": "geo_subset::bce0a0cbc8534f13b8a62911b6d8746e", "gid": "egroup::1793613900753_cmj2yv", "width": 45, "height": 46}, {"kind": "color", "image": "", "imageScale": 100, "x": 58.961, "y": 46.6681, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "LIGHTS OFF", "type": "geo_subset", "name": "LIGHTS_OFF", "uid": "e900fff89c3b43b7959b549d6a431d59", "state": {"GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_OFF", "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_OFF"}, "color": "#1a1a1a", "id": "geo_subset::e900fff89c3b43b7959b549d6a431d59", "gid": "egroup::1793613900753_cmj2yv", "width": 45, "height": 46}, {"id": "group::1793612842759_qbpy8t", "type": "group", "label": "CONFIGURE", "x": 2.7344, "y": 5, "width": 258, "height": 399, "collapsed": false, "direction": "horizontal", "opacity": 100, "_hdrInit": true, "arrowColor": "#ffffff", "arrowSize": 25, "shelfBgOpacity": 100, "shelfBg": "#292929", "expandTrigger": "header", "headerAlign": "center", "titleFontSize": 24}, {"id": "text::1793612943197_r2j3m0", "type": "text", "label": "LAMPS", "color": "#000000", "fontSize": 30, "x": 33.8941, "y": 37.5288, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613900753_cmj2yv"}, {"id": "text::1793612979161_uknind", "type": "text", "label": "COLORS", "color": "#000000", "fontSize": 30, "x": 31.5868, "y": 5.3227, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 11.2338, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "WHITE", "type": "mat_subset", "name": "WHITE", "uid": "0dbb1c12f0fb4e2dad408420429842b6", "state": {"BODYPAINT": "CARPAINT_METALLIC_2_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_2_GLTF.001"}, "color": "#ffffff", "id": "mat_subset::0dbb1c12f0fb4e2dad408420429842b6", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 40.4548, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "BLUE", "type": "mat_subset", "name": "BLUE", "uid": "443ce6c179194717b9cc3fda182db324", "state": {"BODYPAINT": "CARPAINT_METALLIC_3_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_3_GLTF.001"}, "color": "#152d8e", "id": "mat_subset::443ce6c179194717b9cc3fda182db324", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 69.6755, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "GREY", "type": "mat_subset", "name": "GREY", "uid": "2ffb818c7ed342beaa959ecee783f1e7", "state": {"BODYPAINT": "CARPAINT_METALLIC_1_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_1_GLTF.001"}, "color": "#808080", "id": "mat_subset::2ffb818c7ed342beaa959ecee783f1e7", "gid": "egroup::1793613897110_jxw3ri"}, {"id": "text::1793613397474_nvijlc", "type": "text", "label": "DOORS", "color": "#000000", "fontSize": 30, "x": 34.1274, "y": 70.1383, "groupId": "group::1793612842759_qbpy8t"}, {"id": "shape::1793613540208_fesoxw", "type": "shape", "label": "Design Element", "x": 6.5504, "y": 4.6394, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613897110_jxw3ri"}, {"id": "shape::1793613586917_a6es9p", "type": "shape", "label": "Design Element", "x": 6.5544, "y": 37.0835, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613900753_cmj2yv"}, {"id": "shape::1793613607821_9mf4we", "type": "shape", "label": "Design Element", "x": 6.5544, "y": 69.342, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t"}, {"kind": "color", "image": "", "imageScale": 100, "x": 35.4948, "y": 5.9713, "size": 227, "shape": "square", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "FREECAM", "type": "camera", "name": "FREECAM", "color": "#ffffff", "id": "camera::FREECAM", "width": 227, "height": 62, "z": 3}, {"id": "text::1793614005608_n4mqu4", "type": "text", "label": "EXTERIOR", "color": "#000000", "fontSize": 30, "x": 38.4304, "y": 6.9599, "groupId": null, "gid": "egroup::1793614005608_mgtk5z"}, {"kind": "color", "image": "", "imageScale": 100, "x": 50.3385, "y": 5.9713, "size": 46, "shape": "square", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "DASHCAM", "type": "camera", "name": "DASHCAM", "color": "#ffffff", "id": "camera::1793614052389_gdh8k7", "width": 227, "height": 61, "z": 4, "hidden": false}, {"id": "text::1793614052389_lohkgi", "type": "text", "label": "INTERIOR", "color": "#000000", "fontSize": 30, "x": 53.4068, "y": 6.9599, "groupId": null, "gid": "egroup::1793614052389_lmnyaf", "hidden": false}, {"kind": "color", "image": "", "imageScale": 100, "x": 41.2338, "y": 78.9187, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "Anim Set 1", "type": "anim_combo", "name": "Anim Set 1", "color": "#ffffff", "id": "anim_combo::Anim Set 1", "width": 46, "height": 46}, {"kind": "color", "image": "", "imageScale": 100, "x": 21.875, "y": 8.125, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "BLINKERS", "type": "geo_anim", "name": "__geov__GEOMETRIES_BLINKERS", "color": "#16a085", "id": "geo_anim::__geov__GEOMETRIES_BLINKERS"}]/*WCE_OVERLAYS_END*/;
-const WCE_THEME = /*WCE_THEME_START*/{"colors": {"bg": "#0a0a0b", "panel": "#101013", "border": "#1c1c22", "accent": "#c8a96e", "a2": "#4a8cff", "ok": "#4caf7d", "hot": "#ff6b35", "cam": "#9b59b6", "text": "#e2ddd6", "muted": "#52526a"}, "panel2Bg": "#000000", "panel2Opacity": 100, "panelLayout": "tabs", "panelWidth": 300, "panelHidden": false, "deviceOverrides": {"mobileH": null, "mobileV": null}, "typography": {"family": "Rajdhani", "size": 100, "letterSpacing": 0.07, "weight": 500, "italic": false, "transform": "lowercase"}, "groups": [{"id": "primary", "label": "Global", "selectors": [".pb2", ".gb", ".tb", ".anim-btn", ".cam-btn", ".tt-btn", ".vc", ".tnb", ".cin-btn", "#ar-btn", ".wce-overlay-action-btn", ".sr select"], "shape": "rounded", "radius": 3, "padY": 7, "padX": 10, "borderWidth": 1}], "overlays": [{"kind": "color", "image": "", "imageScale": 100, "x": 23.8961, "y": 47.1474, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "LIGHTS ON", "type": "geo_subset", "name": "LIGHTS_ON", "uid": "bce0a0cbc8534f13b8a62911b6d8746e", "state": {"GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_ON", "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_ON"}, "color": "#ffffff", "id": "geo_subset::bce0a0cbc8534f13b8a62911b6d8746e", "gid": "egroup::1793613900753_cmj2yv", "width": 45, "height": 46}, {"kind": "color", "image": "", "imageScale": 100, "x": 58.961, "y": 46.6681, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "LIGHTS OFF", "type": "geo_subset", "name": "LIGHTS_OFF", "uid": "e900fff89c3b43b7959b549d6a431d59", "state": {"GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_OFF", "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_OFF"}, "color": "#1a1a1a", "id": "geo_subset::e900fff89c3b43b7959b549d6a431d59", "gid": "egroup::1793613900753_cmj2yv", "width": 45, "height": 46}, {"id": "group::1793612842759_qbpy8t", "type": "group", "label": "CONFIGURE", "x": 2.7344, "y": 5, "width": 258, "height": 399, "collapsed": false, "direction": "horizontal", "opacity": 100, "_hdrInit": true, "arrowColor": "#ffffff", "arrowSize": 25, "shelfBgOpacity": 100, "shelfBg": "#292929", "expandTrigger": "header", "headerAlign": "center", "titleFontSize": 24}, {"id": "text::1793612943197_r2j3m0", "type": "text", "label": "LAMPS", "color": "#000000", "fontSize": 30, "x": 33.8941, "y": 37.5288, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613900753_cmj2yv"}, {"id": "text::1793612979161_uknind", "type": "text", "label": "COLORS", "color": "#000000", "fontSize": 30, "x": 31.5868, "y": 5.3227, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 11.2338, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "WHITE", "type": "mat_subset", "name": "WHITE", "uid": "0dbb1c12f0fb4e2dad408420429842b6", "state": {"BODYPAINT": "CARPAINT_METALLIC_2_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_2_GLTF.001"}, "color": "#ffffff", "id": "mat_subset::0dbb1c12f0fb4e2dad408420429842b6", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 40.4548, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "BLUE", "type": "mat_subset", "name": "BLUE", "uid": "443ce6c179194717b9cc3fda182db324", "state": {"BODYPAINT": "CARPAINT_METALLIC_3_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_3_GLTF.001"}, "color": "#152d8e", "id": "mat_subset::443ce6c179194717b9cc3fda182db324", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 69.6755, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "GREY", "type": "mat_subset", "name": "GREY", "uid": "2ffb818c7ed342beaa959ecee783f1e7", "state": {"BODYPAINT": "CARPAINT_METALLIC_1_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_1_GLTF.001"}, "color": "#808080", "id": "mat_subset::2ffb818c7ed342beaa959ecee783f1e7", "gid": "egroup::1793613897110_jxw3ri"}, {"id": "text::1793613397474_nvijlc", "type": "text", "label": "DOORS", "color": "#000000", "fontSize": 30, "x": 34.1274, "y": 70.1383, "groupId": "group::1793612842759_qbpy8t"}, {"id": "shape::1793613540208_fesoxw", "type": "shape", "label": "Design Element", "x": 6.5504, "y": 4.6394, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613897110_jxw3ri"}, {"id": "shape::1793613586917_a6es9p", "type": "shape", "label": "Design Element", "x": 6.5544, "y": 37.0835, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613900753_cmj2yv"}, {"id": "shape::1793613607821_9mf4we", "type": "shape", "label": "Design Element", "x": 6.5544, "y": 69.342, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t"}, {"kind": "color", "image": "", "imageScale": 100, "x": 35.4948, "y": 5.9713, "size": 227, "shape": "square", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "FREECAM", "type": "camera", "name": "FREECAM", "color": "#ffffff", "id": "camera::FREECAM", "width": 227, "height": 62, "z": 3}, {"id": "text::1793614005608_n4mqu4", "type": "text", "label": "EXTERIOR", "color": "#000000", "fontSize": 30, "x": 38.4304, "y": 6.9599, "groupId": null, "gid": "egroup::1793614005608_mgtk5z"}, {"kind": "color", "image": "", "imageScale": 100, "x": 50.3385, "y": 5.9713, "size": 46, "shape": "square", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "DASHCAM", "type": "camera", "name": "DASHCAM", "color": "#ffffff", "id": "camera::1793614052389_gdh8k7", "width": 227, "height": 61, "z": 4, "hidden": false}, {"id": "text::1793614052389_lohkgi", "type": "text", "label": "INTERIOR", "color": "#000000", "fontSize": 30, "x": 53.4068, "y": 6.9599, "groupId": null, "gid": "egroup::1793614052389_lmnyaf", "hidden": false}, {"kind": "color", "image": "", "imageScale": 100, "x": 41.2338, "y": 78.9187, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "Anim Set 1", "type": "anim_combo", "name": "Anim Set 1", "color": "#ffffff", "id": "anim_combo::Anim Set 1", "width": 46, "height": 46}, {"kind": "color", "image": "", "imageScale": 100, "x": 21.875, "y": 8.125, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "BLINKERS", "type": "geo_anim", "name": "__geov__GEOMETRIES_BLINKERS", "color": "#16a085", "id": "geo_anim::__geov__GEOMETRIES_BLINKERS"}], "customGroups": [], "profiles": [], "startupProfileId": null, "thumbnailGroups": [], "highlightGroups": [], "globalThumbProps": {"size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff"}, "chromeOverrides": {}, "startupPage": {"bgImage": null, "bgOpacity": 100, "iconImage": null, "iconOpacity": 100, "iconSize": 28, "colTxt": "", "colBar": "", "colErr": "#c0392b", "txtBoot": "INITIALISING", "txtInit": "LOADING CONFIG", "txtModel": "LOADING MODEL", "txtReady": "READY", "txtErr": "ERROR \u2014", "txtErrSt": "LOAD ERROR", "perStateMedia": false, "readyMinHoldMs": 0, "textOpacity": 100, "circleThickness": 1.5, "fontFamily": "", "fontSize": 10, "fontWeight": 400, "fontItalic": false}, "annotationPopup": {"bgColor": "#0a0a0c", "bgOpacity": 92, "borderColor": "#c8a96e", "borderWidth": 1, "radius": 6, "textColor": "#ffffff", "textFontSize": 14, "videoWidthPct": 26, "imageWidthPct": 26, "triggerMode": "hover", "markerColor": "#c8a96e", "markerOpacity": 100, "markerBorderWidth": 2, "markerGlow": 6}, "annotationContent": {}, "pricing": {"items": {}, "groups": []}, "mediaViewer": {"coverPct": 80, "fit": "contain", "bgMode": "dim", "dimPct": 75, "blurPx": 12, "bgColor": "#000000", "showClose": true, "closeOnBackdrop": true, "closeOnEsc": true, "anim": "fade", "animMs": 220, "radius": 6, "borderWidth": 0, "borderColor": "#ffffff", "shadow": true, "vidAutoplay": true, "vidLoop": true, "vidMuted": false, "vidControls": true}, "designerGrid": {"show": false, "color": "#000000", "snap": true, "size": 40, "level": 6, "showByMode": {"edit": false}}, "uiScale": null, "elementGroups": [{"id": "egroup::1793613897110_jxw3ri", "name": "Group 1"}, {"id": "egroup::1793613900753_cmj2yv", "name": "Group 2"}, {"id": "egroup::1793614005608_mgtk5z", "name": "Group 4"}, {"id": "egroup::1793614052389_lmnyaf", "name": "Group 7"}], "panelHiddenByDevice": {"desktop": false, "mobileV": false, "mobileH": false}}/*WCE_THEME_END*/;
+const WCE_THEME = /*WCE_THEME_START*/{"colors": {"bg": "#0a0a0b", "panel": "#101013", "border": "#1c1c22", "accent": "#c8a96e", "a2": "#4a8cff", "ok": "#4caf7d", "hot": "#ff6b35", "cam": "#9b59b6", "text": "#e2ddd6", "muted": "#52526a"}, "panel2Bg": "#000000", "panel2Opacity": 100, "panelLayout": "tabs", "panelWidth": 300, "panelHidden": false, "deviceOverrides": {"mobileH": null, "mobileV": null}, "typography": {"family": "Rajdhani", "size": 100, "letterSpacing": 0.07, "weight": 500, "italic": false, "transform": "lowercase"}, "groups": [{"id": "primary", "label": "Global", "selectors": [".pb2", ".gb", ".tb", ".anim-btn", ".cam-btn", ".tt-btn", ".vc", ".tnb", ".cin-btn", "#ar-btn", ".wce-overlay-action-btn", ".sr select"], "shape": "rounded", "radius": 3, "padY": 7, "padX": 10, "borderWidth": 1}], "overlays": [{"kind": "color", "image": "", "imageScale": 100, "x": 23.8961, "y": 47.1474, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "LIGHTS ON", "type": "geo_subset", "name": "LIGHTS_ON", "uid": "bce0a0cbc8534f13b8a62911b6d8746e", "state": {"GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_ON", "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_ON"}, "color": "#ffffff", "id": "geo_subset::bce0a0cbc8534f13b8a62911b6d8746e", "gid": "egroup::1793613900753_cmj2yv", "width": 45, "height": 46}, {"kind": "color", "image": "", "imageScale": 100, "x": 58.961, "y": 46.6681, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "LIGHTS OFF", "type": "geo_subset", "name": "LIGHTS_OFF", "uid": "e900fff89c3b43b7959b549d6a431d59", "state": {"GEOMETRIES_INTERIOR_LIGHTS": "GEOMETRIES_INTERIOR_LIGHTS_OFF", "GEOMETRIES_LAMPS": "GEOMETRIES_LAMPS_OFF"}, "color": "#1a1a1a", "id": "geo_subset::e900fff89c3b43b7959b549d6a431d59", "gid": "egroup::1793613900753_cmj2yv", "width": 45, "height": 46}, {"id": "group::1793612842759_qbpy8t", "type": "group", "label": "CONFIGURE", "x": 2.7344, "y": 5, "width": 258, "height": 399, "collapsed": false, "direction": "horizontal", "opacity": 100, "_hdrInit": true, "arrowColor": "#ffffff", "arrowSize": 25, "shelfBgOpacity": 100, "shelfBg": "#292929", "expandTrigger": "header", "headerAlign": "center", "titleFontSize": 24}, {"id": "text::1793612943197_r2j3m0", "type": "text", "label": "LAMPS", "color": "#000000", "fontSize": 30, "x": 33.8941, "y": 37.5288, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613900753_cmj2yv"}, {"id": "text::1793612979161_uknind", "type": "text", "label": "COLORS", "color": "#000000", "fontSize": 30, "x": 31.5868, "y": 5.3227, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 11.2338, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "WHITE", "type": "mat_subset", "name": "WHITE", "uid": "0dbb1c12f0fb4e2dad408420429842b6", "state": {"BODYPAINT": "CARPAINT_METALLIC_2_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_2_GLTF.001"}, "color": "#ffffff", "id": "mat_subset::0dbb1c12f0fb4e2dad408420429842b6", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 40.4548, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "BLUE", "type": "mat_subset", "name": "BLUE", "uid": "443ce6c179194717b9cc3fda182db324", "state": {"BODYPAINT": "CARPAINT_METALLIC_3_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_3_GLTF.001"}, "color": "#152d8e", "id": "mat_subset::443ce6c179194717b9cc3fda182db324", "gid": "egroup::1793613897110_jxw3ri"}, {"kind": "color", "image": "", "imageScale": 100, "x": 69.6755, "y": 14.8994, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "GREY", "type": "mat_subset", "name": "GREY", "uid": "2ffb818c7ed342beaa959ecee783f1e7", "state": {"BODYPAINT": "CARPAINT_METALLIC_1_GLTF", "BODYPAINTWITHAO": "CARPAINT_METALLIC_1_GLTF.001"}, "color": "#808080", "id": "mat_subset::2ffb818c7ed342beaa959ecee783f1e7", "gid": "egroup::1793613897110_jxw3ri"}, {"id": "text::1793613397474_nvijlc", "type": "text", "label": "DOORS", "color": "#000000", "fontSize": 30, "x": 34.1274, "y": 70.1383, "groupId": "group::1793612842759_qbpy8t"}, {"id": "shape::1793613540208_fesoxw", "type": "shape", "label": "Design Element", "x": 6.5504, "y": 4.6394, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613897110_jxw3ri"}, {"id": "shape::1793613586917_a6es9p", "type": "shape", "label": "Design Element", "x": 6.5544, "y": 37.0835, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t", "gid": "egroup::1793613900753_cmj2yv"}, {"id": "shape::1793613607821_9mf4we", "type": "shape", "label": "Design Element", "x": 6.5544, "y": 69.342, "width": 220, "height": 99, "shape": "square", "radius": 12, "color": "#d9d9d9", "fillOpacity": 100, "borderWidth": 2, "borderColor": "#444444", "opacity": 100, "groupId": "group::1793612842759_qbpy8t"}, {"kind": "color", "image": "", "imageScale": 100, "x": 35.4948, "y": 5.9713, "size": 227, "shape": "square", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "FREECAM", "type": "camera", "name": "FREECAM", "color": "#ffffff", "id": "camera::FREECAM", "width": 227, "height": 62, "z": 3}, {"id": "text::1793614005608_n4mqu4", "type": "text", "label": "EXTERIOR", "color": "#000000", "fontSize": 30, "x": 38.4304, "y": 6.9599, "groupId": null, "gid": "egroup::1793614005608_mgtk5z"}, {"kind": "color", "image": "", "imageScale": 100, "x": 50.3385, "y": 5.9713, "size": 46, "shape": "square", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "DASHCAM", "type": "camera", "name": "DASHCAM", "color": "#ffffff", "id": "camera::1793614052389_gdh8k7", "width": 227, "height": 61, "z": 4, "hidden": false}, {"id": "text::1793614052389_lohkgi", "type": "text", "label": "INTERIOR", "color": "#000000", "fontSize": 30, "x": 53.4068, "y": 6.9599, "groupId": null, "gid": "egroup::1793614052389_lmnyaf", "hidden": false}, {"kind": "color", "image": "", "imageScale": 100, "x": 41.2338, "y": 78.9187, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#000000", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": "group::1793612842759_qbpy8t", "label": "Anim Set 1", "type": "anim_combo", "name": "Anim Set 1", "color": "#ffffff", "id": "anim_combo::Anim Set 1", "width": 46, "height": 46}, {"kind": "color", "image": "", "imageScale": 100, "x": 21.875, "y": 8.125, "size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff", "opacity": 100, "hover": {"scale": 108, "border": "auto"}, "groupId": null, "label": "BLINKERS", "type": "geo_anim", "name": "__geov__GEOMETRIES_BLINKERS", "color": "#16a085", "id": "geo_anim::__geov__GEOMETRIES_BLINKERS"}], "customGroups": [], "profiles": [], "startupProfileId": null, "thumbnailGroups": [], "highlightGroups": [], "globalThumbProps": {"size": 46, "shape": "circle", "radius": 12, "borderWidth": 2, "borderColor": "#ffffff"}, "chromeOverrides": {}, "startupPage": {"bgImage": null, "bgOpacity": 100, "iconImage": null, "iconOpacity": 100, "iconSize": 28, "colTxt": "", "colBar": "", "colErr": "#c0392b", "txtBoot": "INITIALISING", "txtInit": "LOADING CONFIG", "txtModel": "LOADING MODEL", "txtReady": "READY", "txtErr": "ERROR \u2014", "txtErrSt": "LOAD ERROR", "perStateMedia": false, "readyMinHoldMs": 0, "textOpacity": 100, "circleThickness": 1.5, "fontFamily": "", "fontSize": 10, "fontWeight": 400, "fontItalic": false}, "pricing": {"items": {}, "groups": []}, "mediaViewer": {"coverPct": 80, "fit": "contain", "bgMode": "dim", "dimPct": 75, "blurPx": 12, "bgColor": "#000000", "showClose": true, "closeOnBackdrop": true, "closeOnEsc": true, "anim": "fade", "animMs": 220, "radius": 6, "borderWidth": 0, "borderColor": "#ffffff", "shadow": true, "vidAutoplay": true, "vidLoop": true, "vidMuted": false, "vidControls": true}, "designerGrid": {"show": false, "color": "#000000", "snap": true, "size": 40, "level": 6, "showByMode": {"edit": false}}, "uiScale": null, "elementGroups": [{"id": "egroup::1793613897110_jxw3ri", "name": "Group 1"}, {"id": "egroup::1793613900753_cmj2yv", "name": "Group 2"}, {"id": "egroup::1793614005608_mgtk5z", "name": "Group 4"}, {"id": "egroup::1793614052389_lmnyaf", "name": "Group 7"}], "panelHiddenByDevice": {"desktop": false, "mobileV": false, "mobileH": false}}/*WCE_THEME_END*/;
 const WCE_PROFILES = /*WCE_PROFILES_START*/[]/*WCE_PROFILES_END*/;
 const WCE_THUMBNAIL_GROUPS = /*WCE_THUMBGROUPS_START*/[]/*WCE_THUMBGROUPS_END*/;
+if(window.WCE_DESIGNER_ANNOT){
+  Object.assign(WCE_THEME,window.WCE_DESIGNER_ANNOT.root);
+  Object.entries(window.WCE_DESIGNER_ANNOT.devices).forEach(([view,vals])=>{
+    if(WCE_THEME.deviceOverrides && WCE_THEME.deviceOverrides[view]) Object.assign(WCE_THEME.deviceOverrides[view],vals);
+  });
+}
 const _initHdri = (CFG.hdris && CFG.hdris.length) ? (CFG.hdris.find(h => h.default) || CFG.hdris[0]) : null;
 const _wceBloomOv=(function(){
   try{
@@ -2606,10 +738,18 @@ canvas.addEventListener('wheel',function(ev){
 },{passive:false});
 const _wcePtrs=new Map(); let _wcePinchD=0;
 function _wcePinchDist(){ const a=Array.from(_wcePtrs.values()); return Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]); }
+let _wcePinchHeld=false;
+function _wcePinchHold(){
+  if(!_wcePinchHeld && _camDistanceLocked && ctrl.enableRotate){ ctrl.enableRotate=false; _wcePinchHeld=true; }
+}
+function _wcePinchRelease(){
+  if(_wcePinchHeld){ _wcePinchHeld=false; ctrl.enableRotate=true; }
+}
 canvas.addEventListener('pointerdown',function(ev){
   if(ev.pointerType!=='touch') return;
+  if(ev.isPrimary){ _wcePtrs.clear(); _wcePinchRelease(); }
   _wcePtrs.set(ev.pointerId,[ev.clientX,ev.clientY]);
-  if(_wcePtrs.size===2) _wcePinchD=_wcePinchDist();
+  if(_wcePtrs.size===2){ _wcePinchD=_wcePinchDist(); _wcePinchHold(); }
 });
 canvas.addEventListener('pointermove',function(ev){
   if(!_wcePtrs.has(ev.pointerId)) return;
@@ -2620,7 +760,10 @@ canvas.addEventListener('pointermove',function(ev){
     _wcePinchD=d;
   }
 });
-function _wcePtrEnd(ev){ _wcePtrs.delete(ev.pointerId); _wcePinchD=0; }
+function _wcePtrEnd(ev){
+  _wcePtrs.delete(ev.pointerId); _wcePinchD=0;
+  if(_wcePtrs.size<2) _wcePinchRelease();
+}
 canvas.addEventListener('pointerup',_wcePtrEnd);
 canvas.addEventListener('pointercancel',_wcePtrEnd);
 canvas.addEventListener('pointerdown',function(){ try{ window.focus(); }catch(_e){} });
@@ -5535,6 +3678,7 @@ function _applyCamDistanceLock(){
   ctrl.maxDistance=_camLockedDist+_CAM_LOCK_EPS;
 }
 function _wceEngageZoomPanLock(camPos, lookTgt){
+  _wcePinchHeld=false;
   const _dir=new THREE.Vector3().subVectors(lookTgt,camPos);
   if(_dir.lengthSq()<1e-10) _dir.set(0,0,-1); else _dir.normalize();
   _camDistanceLocked=true;
@@ -5548,10 +3692,12 @@ function _wceEngageZoomPanLock(camPos, lookTgt){
   _wceSetupLookLimits(_wceZoomPending||_wceZoomDef, _dir);
 }
 function _wceEngagePlaceLock(){
+  _wcePinchHeld=false;
   _wceEngageZoomPanLock(cam.position, ctrl.target);
   ctrl.enableRotate=false;
 }
 function _wceReleaseCamLock(){
+  _wcePinchHeld=false;
   _camDistanceLocked=false;
   ctrl.enableRotate=true;
   _wceSetZoomEnabled(true);
@@ -8033,156 +6179,13 @@ _initialHdriReadyPromise.then(()=>{
   });
 });
 _loadHDRIItem(_initHdri);
-const PONK_ENCRYPTED = false;
-const PONK_EXTERNAL = true;
-const PONK_KEY = "";
-function _ponkHexToBytes(hex) {
-  const out = new Uint8Array(hex.length / 2);
-  for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
-  return out;
-}
-let _ponkKeyPromise = null;
-function _ponkGetKey() {
-  if (!_ponkKeyPromise) {
-    _ponkKeyPromise = crypto.subtle.importKey('raw', _ponkHexToBytes(PONK_KEY), 'AES-GCM', false, ['decrypt']);
-  }
-  return _ponkKeyPromise;
-}
-function _ponkUrl(url) {
-  return url.replace(/\.(glb|gltf|json)$/i, '.ponk');
-}
-async function _ponkFetchDecrypt(url) {
-  const resp = await fetch(url);
-  if (!resp.ok) throw new Error('PONK fetch failed: ' + url + ' (' + resp.status + ')');
-  const buf = await resp.arrayBuffer();
-  const bytes = new Uint8Array(buf);
-  const magic = String.fromCharCode(bytes[0], bytes[1], bytes[2], bytes[3]);
-  if (magic !== 'PONK') throw new Error('Bad PONK magic in ' + url + ': ' + magic);
-  const iv = bytes.subarray(4, 16);
-  const ciphertext = bytes.subarray(16);
-  const key = await _ponkGetKey();
-  return await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, ciphertext);
-}
-async function _ponkFetchJSON(url) {
-  const plaintext = await _ponkFetchDecrypt(_ponkUrl(url));
-  return JSON.parse(new TextDecoder('utf-8').decode(plaintext));
-}
-const _PONK_GLB_MAGIC = 0x46546C67;
-const _PONK_JSON_CHUNK = 0x4E4F534A;
-const _PONK_BIN_CHUNK = 0x004E4942;
-function _ponkRebuildBin(manifest, payloadBytes) {
-  const out = new Uint8Array(manifest.binLength);
-  const outView = new DataView(out.buffer);
-  let cursor = 0;
-  for (const region of manifest.regions) {
-    if (region.type === 'raw') {
-      out.set(payloadBytes.subarray(cursor, cursor + region.byteLength), region.byteOffset);
-      cursor += region.byteLength;
-    } else {
-      const { compCount, count, scale, offset, byteOffset } = region;
-      for (let vi = 0; vi < count; vi++) {
-        for (let ci = 0; ci < compCount; ci++) {
-          const q = payloadBytes[cursor] | (payloadBytes[cursor + 1] << 8);
-          const qSigned = q >= 0x8000 ? q - 0x10000 : q;
-          cursor += 2;
-          const fval = scale[ci] !== 0 ? (qSigned + 32767) * scale[ci] + offset[ci] : offset[ci];
-          outView.setFloat32(byteOffset + (vi * compCount + ci) * 4, fval, true);
-        }
-      }
-    }
-  }
-  return out;
-}
-function _ponkBuildGlbArrayBuffer(gltfJson, binBytes) {
-  const jsonStr = JSON.stringify(gltfJson);
-  let jsonBytes = new TextEncoder().encode(jsonStr);
-  const jsonPad = (4 - (jsonBytes.length % 4)) % 4;
-  if (jsonPad) {
-    const padded = new Uint8Array(jsonBytes.length + jsonPad);
-    padded.set(jsonBytes);
-    padded.fill(0x20, jsonBytes.length);
-    jsonBytes = padded;
-  }
-  const binPad = (4 - (binBytes.length % 4)) % 4;
-  let paddedBin = binBytes;
-  if (binPad) {
-    paddedBin = new Uint8Array(binBytes.length + binPad);
-    paddedBin.set(binBytes);
-  }
-  const totalLen = 12 + 8 + jsonBytes.length + (paddedBin.length ? 8 + paddedBin.length : 0);
-  const out = new ArrayBuffer(totalLen);
-  const view = new DataView(out);
-  let offset = 0;
-  view.setUint32(offset, _PONK_GLB_MAGIC, true); offset += 4;
-  view.setUint32(offset, 2, true); offset += 4;
-  view.setUint32(offset, totalLen, true); offset += 4;
-  view.setUint32(offset, jsonBytes.length, true); offset += 4;
-  view.setUint32(offset, _PONK_JSON_CHUNK, true); offset += 4;
-  new Uint8Array(out, offset, jsonBytes.length).set(jsonBytes); offset += jsonBytes.length;
-  if (paddedBin.length) {
-    view.setUint32(offset, paddedBin.length, true); offset += 4;
-    view.setUint32(offset, _PONK_BIN_CHUNK, true); offset += 4;
-    new Uint8Array(out, offset, paddedBin.length).set(paddedBin); offset += paddedBin.length;
-  }
-  return out;
-}
-function _ponkDecodeGeometry(plaintextArrayBuffer) {
-  const bytes = new Uint8Array(plaintextArrayBuffer);
-  const view = new DataView(plaintextArrayBuffer);
-  const manifestLen = view.getUint32(0, true);
-  const manifestBytes = bytes.subarray(4, 4 + manifestLen);
-  const manifest = JSON.parse(new TextDecoder('utf-8').decode(manifestBytes));
-  const payload = bytes.subarray(4 + manifestLen);
-  const binBytes = _ponkRebuildBin(manifest, payload);
-  return _ponkBuildGlbArrayBuffer(manifest.gltf, binBytes);
-}
-async function _ponkFetchModel(url) {
-  const plaintext = await _ponkFetchDecrypt(_ponkUrl(url));
-  return _ponkDecodeGeometry(plaintext);
-}
-async function _ponkFetchGltfExternal(gltfUrl, loader) {
-  const manifestPlain = await _ponkFetchDecrypt(_ponkUrl(gltfUrl));
-  const manifest = JSON.parse(new TextDecoder('utf-8').decode(manifestPlain));
-  const gltfJson = manifest.gltf;
-  const fileMap = manifest.fileMap || {};
-  const baseDir = gltfUrl.includes('/') ? gltfUrl.slice(0, gltfUrl.lastIndexOf('/') + 1) : '';
-  const urlMap = new Map();
-  const bufferUri = (gltfJson.buffers && gltfJson.buffers[0] && gltfJson.buffers[0].uri) || null;
-  if (bufferUri && fileMap[bufferUri]) {
-    const payloadPlain = await _ponkFetchDecrypt(baseDir + fileMap[bufferUri]);
-    const binBytes = _ponkRebuildBin(manifest, new Uint8Array(payloadPlain));
-    const binBlob = new Blob([binBytes], { type: 'application/octet-stream' });
-    urlMap.set(baseDir + bufferUri, URL.createObjectURL(binBlob));
-  }
-  const mimeByExt = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp' };
-  for (const img of (gltfJson.images || [])) {
-    if (!img.uri || !fileMap[img.uri]) continue;
-    const imgPlain = await _ponkFetchDecrypt(baseDir + fileMap[img.uri]);
-    const ext = img.uri.split('.').pop().toLowerCase();
-    const imgBlob = new Blob([imgPlain], { type: mimeByExt[ext] || 'application/octet-stream' });
-    urlMap.set(baseDir + img.uri, URL.createObjectURL(imgBlob));
-  }
-  loader.manager.setURLModifier((url) => urlMap.has(url) ? urlMap.get(url) : url);
-  return new Promise((resolve, reject) => {
-    loader.parse(gltfJson, baseDir, resolve, reject);
-  });
-}
 _suApplyStateMedia('init');
 prog(10,SU_TXT.init);
 try{
   if(PONK_ENCRYPTED){
     varData=await _ponkFetchJSON('variants.json').catch(()=>({}));
-    try{
-      const loaded=await _ponkFetchJSON('config.json');
-      Object.assign(CFG,loaded);
-    }catch(e){console.warn('[WCE] config.json fetch failed',e);}
   } else {
     varData=await fetch('variants.json').then(r=>r.ok?r.json():{}).catch(()=>{});
-    try{
-      const cfgResp=await fetch('config.json');
-      if(cfgResp.ok){const loaded=await cfgResp.json();Object.assign(CFG,loaded);}
-      else console.warn('[WCE] config.json not found ('+cfgResp.status+') — using inline defaults');
-    }catch(e){console.warn('[WCE] config.json fetch failed',e);}
   }
 }catch(fetchErr){
   console.error('[WCE] Init fetch error:',fetchErr);
@@ -8784,9 +6787,9 @@ async function _onModelLoaded(gltf){
 }
 const _WCE_VARIANT_FOLDER_NAMES = {high:'High', medium:'Medium', low:'Low', verylow:'VeryLow'};
 function _wceVariantPath(variant){
-  if(variant === 'current') return 'Highest/26566b275491.gltf';
-  const token = CFG.model_token || 'Highest/26566b275491.gltf'.replace(/^.*\//,'').replace(/\.[^.]+$/,'');
-  const ext = CFG.model_ext || 'Highest/26566b275491.gltf'.split('.').pop();
+  if(variant === 'current') return CFG.model_file;
+  const token = CFG.model_token || String(CFG.model_file).replace(/^.*\//,'').replace(/\.[^.]+$/,'');
+  const ext = CFG.model_ext || String(CFG.model_file).split('.').pop();
   const folderName = _WCE_VARIANT_FOLDER_NAMES[variant] || (variant.charAt(0).toUpperCase()+variant.slice(1));
   return folderName+'/'+token+'_'+variant+'.'+ext;
 }
