@@ -108,12 +108,12 @@
     },
     "CARPAINT_METALLIC_1_GLTF": {
       "color": [
-        0.035601332783699036,
-        0.026241226121783257,
-        0.026241226121783257
+        0.051269471645355225,
+        0.04518623277544975,
+        0.043735045939683914
       ],
       "metallic": 0.25,
-      "roughness": 0.25,
+      "roughness": 0.3,
       "emissive": [
         1.0,
         1.0,
@@ -126,7 +126,7 @@
       "sheenRoughness": 0.0,
       "transmission": 0.0,
       "ior": 1.5,
-      "specularIntensity": 1.0
+      "specularIntensity": 0.5
     },
     "CARPAINT_METALLIC_2_GLTF": {
       "color": [
@@ -306,9 +306,9 @@
     },
     "CARPAINT_METALLIC_1_GLTF.001": {
       "color": [
-        0.035601332783699036,
-        0.026241226121783257,
-        0.026241226121783257
+        0.051269471645355225,
+        0.04518623277544975,
+        0.043735045939683914
       ],
       "metallic": 0.25,
       "roughness": 0.2,
@@ -324,7 +324,7 @@
       "sheenRoughness": 0.0,
       "transmission": 0.0,
       "ior": 1.5,
-      "specularIntensity": 1.0
+      "specularIntensity": 0.75
     }
   },
   "mat_bc": {
@@ -687,7 +687,7 @@
   "startup_sound": "",
   "camera": {
     "orbit_damping": 0.25,
-    "zoom_min": 5.619,
+    "zoom_min": 4.883,
     "zoom_max": 11.469,
     "zoom_min_offset": [
       0.0,
@@ -697,7 +697,7 @@
       0.0,
       -0.0
     ],
-    "floor_z": 0.187,
+    "floor_z": 0.7184,
     "lock_zoom": "off",
     "lock_zoom_phone": false,
     "fit_on_resize": false,
@@ -1717,7 +1717,7 @@
   ],
   "cameras": {
     "fly_duration": 1.2,
-    "zoom_min": 5.619,
+    "zoom_min": 4.883,
     "zoom_max": 11.469,
     "zoom_min_offset": [
       0.0,
@@ -1764,7 +1764,7 @@
         "hide_hotspot_dist": 0.5,
         "hide_image_dist": 0.5,
         "default": false,
-        "focal_length_mm": 15.0,
+        "focal_length_mm": 20.0,
         "sensor_width_mm": 36.0,
         "look": {
           "zoom_in": 2.0,
@@ -1774,9 +1774,9 @@
       {
         "name": "FREECAM",
         "position": [
-          -9.5598,
-          0.6711,
-          6.3356
+          -9.5595,
+          0.7092,
+          6.3354
         ],
         "target": [
           0.0,
@@ -1794,7 +1794,41 @@
         "default": true,
         "focal_length_mm": 50.0,
         "sensor_width_mm": 36.0,
-        "allow_pan": true
+        "allow_pan": true,
+        "hide_items": [
+          {
+            "name": "IMG_SEQUENCE_DASHCAM_IN",
+            "pos": [
+              -1.1257,
+              1.169,
+              0.0049
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FIRST_ROW",
+            "pos": [
+              0.8162,
+              1.2373,
+              0.5923
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_LAST_ROW",
+            "pos": [
+              2.4311,
+              1.2867,
+              0.6467
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
+            ]
+          }
+        ]
       },
       {
         "name": "FIRSTROW",
@@ -1826,6 +1860,14 @@
               0.8162,
               1.2373,
               0.5923
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
             ]
           }
         ],
@@ -1860,7 +1902,17 @@
         "look": {
           "zoom_in": 2.0,
           "zoom_out": 1.0
-        }
+        },
+        "hide_items": [
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
+            ]
+          }
+        ]
       }
     ],
     "cinematic": {

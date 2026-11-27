@@ -1051,7 +1051,7 @@ const CFG = {
   "startup_sound": "",
   "camera": {
     "orbit_damping": 0.25,
-    "zoom_min": 6.783,
+    "zoom_min": 4.883,
     "zoom_max": 11.469,
     "zoom_min_offset": [
       0.0,
@@ -1061,7 +1061,7 @@ const CFG = {
       0.0,
       -0.0
     ],
-    "floor_z": 1.2271,
+    "floor_z": 0.7184,
     "lock_zoom": "off",
     "lock_zoom_phone": false,
     "fit_on_resize": false,
@@ -2081,7 +2081,7 @@ const CFG = {
   ],
   "cameras": {
     "fly_duration": 1.2,
-    "zoom_min": 6.783,
+    "zoom_min": 4.883,
     "zoom_max": 11.469,
     "zoom_min_offset": [
       0.0,
@@ -2128,7 +2128,7 @@ const CFG = {
         "hide_hotspot_dist": 0.5,
         "hide_image_dist": 0.5,
         "default": false,
-        "focal_length_mm": 15.0,
+        "focal_length_mm": 20.0,
         "sensor_width_mm": 36.0,
         "look": {
           "zoom_in": 2.0,
@@ -2158,6 +2158,40 @@ const CFG = {
         "default": true,
         "focal_length_mm": 50.0,
         "sensor_width_mm": 36.0,
+        "hide_items": [
+          {
+            "name": "IMG_SEQUENCE_DASHCAM_IN",
+            "pos": [
+              -1.1257,
+              1.169,
+              0.0049
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FIRST_ROW",
+            "pos": [
+              0.8162,
+              1.2373,
+              0.5923
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_LAST_ROW",
+            "pos": [
+              2.4311,
+              1.2867,
+              0.6467
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
+            ]
+          }
+        ],
         "allow_pan": true
       },
       {
@@ -2191,6 +2225,14 @@ const CFG = {
               1.2373,
               0.5923
             ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
+            ]
           }
         ],
         "look": {
@@ -2221,6 +2263,16 @@ const CFG = {
         "default": false,
         "focal_length_mm": 20.0,
         "sensor_width_mm": 36.0,
+        "hide_items": [
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
+            ]
+          }
+        ],
         "look": {
           "zoom_in": 2.0,
           "zoom_out": 1.0
@@ -2666,9 +2718,7 @@ function _wcePanStep(dt){
   _wcePanVel.lerp(_wcePanDes,k);
   if(_wcePanDes.lengthSq()===0 && _wcePanVel.lengthSq()<1e-8){ _wcePanVel.set(0,0,0); return; }
   _wceTmpA.copy(_wcePanVel).multiplyScalar(Math.min(dt,0.1));
-  const _vm=0.015*dist;
-  _wceTmpA.y=Math.max(_wceTmpA.y, Math.min(0, FLOOR_Z+_vm-cam.position.y));
-  if(ROOF_Z!=null) _wceTmpA.y=Math.min(_wceTmpA.y, Math.max(0, ROOF_Z-_vm-cam.position.y));
+  // Vertical panning is intentionally unrestricted; ground/roof limits apply to orbiting, not pan.
   ctrl.target.add(_wceTmpA); cam.position.add(_wceTmpA);
   requestRender(200);
 }
@@ -7562,21 +7612,13 @@ let _wceOcean=null;
     _wceApplyZoomBoundsClamp();
     if(_panMin!==null && !_camDistanceLocked){
       const _dx=Math.max(_panMin.x,Math.min(_panMax.x,ctrl.target.x))-ctrl.target.x;
-      const _dy=Math.max(_panMin.y,Math.min(_panMax.y,ctrl.target.y))-ctrl.target.y;
+      // Keep horizontal pan within the model bounds, but do not clamp vertical pan.
       const _dz=Math.max(_panMin.z,Math.min(_panMax.z,ctrl.target.z))-ctrl.target.z;
-      if(_dx||_dy||_dz){
-        ctrl.target.x+=_dx; ctrl.target.y+=_dy; ctrl.target.z+=_dz;
-        cam.position.x+=_dx; cam.position.y+=_dy; cam.position.z+=_dz;
+      if(_dx||_dz){
+        ctrl.target.x+=_dx; ctrl.target.z+=_dz;
+        cam.position.x+=_dx; cam.position.z+=_dz;
         if(ctrl._panOffset) ctrl._panOffset.set(0,0,0);
       }
-    }
-    if(_wceZoomDef && _wceZoomDef.lock==='free' && _wceZoomDef.allow_pan && !_camDistanceLocked
-       && (ctrl.state===2 || ctrl.state===4 || ctrl.state===5)){
-      const _pm=0.015*Math.max(0.05,cam.position.distanceTo(ctrl.target));
-      let _py=0;
-      if(cam.position.y<FLOOR_Z+_pm) _py=FLOOR_Z+_pm-cam.position.y;
-      else if(ROOF_Z!=null && cam.position.y>ROOF_Z-_pm) _py=ROOF_Z-_pm-cam.position.y;
-      if(_py){ ctrl.target.y+=_py; cam.position.y+=_py; if(ctrl._panOffset) ctrl._panOffset.set(0,0,0); }
     }
   }
   }
