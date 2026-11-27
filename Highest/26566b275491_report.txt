@@ -3,8 +3,8 @@
 PONKFIGURATOR PRO — Export Report — Highest
 ======================================================================
 File: E:\URBANIA\EXPORT_LWB\Highest\26566b275491.gltf
-Generated: 2026-11-28 00:51:48
-Total size (this .gltf + its .bin + every texture file): 48.65 MB
+Generated: 2026-11-28 02:32:38
+Total size (this .gltf + its .bin + every texture file): 46.53 MB
 
 ======================================================================
 EXPORT CONFIGURATION
@@ -35,7 +35,7 @@ None: every animated object sits under its own ANIM_ empty.
 SIZE BREAKDOWN (approximate — see notes)
 ======================================================================
 Geometry (vertex/index buffers): 0 B
-Textures (loose files, External Textures mode):    24.96 MB
+Textures (loose files, External Textures mode):    22.84 MB
 Unaccounted (other bufferViews): 23.12 MB  — sparse accessor data, custom extensions, etc.; not a bug, just outside this report's simple split
 Note: split is by bufferView/file reference (accessor->geometry, image->texture) — an approximation, not an exact byte-by-byte accounting.
 
@@ -50,11 +50,10 @@ Draco compression: ACTIVE
 TEXTURES
 ======================================================================
 KTX2 (GPU-compressed) active: YES
-Texture count: 90
+Texture count: 89
 Name                                     Format       Colorspace        Size  Mips    Disk size    Est. VRAM
 Carpaint_Clearcoat                       image/jpeg   unknown      1024x1024  auto     219.1 KB      5.33 MB
 Carpaint_Normal                          image/ktx2   unknown      1024x1024    11      1.09 MB      1.33 MB
-Group_004_ao                             image/ktx2   unknown      4096x4096    13     862.5 KB     21.33 MB
 Tex_GROUNDSHADOW_1                       image/png    sRGB          1024x501  auto      37.2 KB      2.61 MB
 Tex_GROUNDSHADOW_2                       image/png    sRGB          1024x501  auto      41.9 KB      2.61 MB
 Image_2.001                              image/ktx2   unknown      2048x2048    12      4.26 MB      5.33 MB
@@ -99,7 +98,7 @@ Image_49                                 image/ktx2   unknown        512x512    
 Image_37                                 image/ktx2   unknown      1024x1024    11     133.2 KB      1.33 MB
 UV_Windshield [Converted]                image/png    sRGB          1713x844  auto     183.1 KB      7.35 MB
 Wood_Carpet_ao                           image/ktx2   unknown      2048x2048    12     124.2 KB      5.33 MB
-plank4k-02                               image/jpeg   sRGB         2867x2867  auto      1.86 MB     41.81 MB
+plank4k-02                               image/ktx2   unknown      2048x2048    12     608.6 KB      5.33 MB
 CAB_DOOR_RH_ao                           image/ktx2   unknown      1024x1024    11      50.1 KB      1.33 MB
 Opacity                                  image/png    sRGB         1024x1024  auto      98.8 KB      5.33 MB
 Image_41                                 image/ktx2   unknown        256x256     9      10.0 KB      85.3 KB
@@ -143,14 +142,14 @@ Plane_005_ao                             image/ktx2   unknown        512x512    
 polySurface4_001_ao                      image/ktx2   unknown      2048x2048    12     272.6 KB      5.33 MB
 Image_43                                 image/ktx2   unknown      1024x1024    11      63.7 KB      1.33 MB
 
-Estimated total VRAM for textures: 323.31 MB  (from real pixel sizes where the file could be read)
+Estimated total VRAM for textures: 265.50 MB  (from real pixel sizes where the file could be read)
 
 Texture resize pass for this file:
   Tier resize:            off
-  Custom Size overrides:  20 (Group_ao 1024px, FIRE_EXTINGUISHER_ao 1024px, Front_Alloy_004_ao 1024px, Front_Tyre005_006_ao 1024px, Group_001_ao 1024px, Rack_Black_ao 1024px ...)
+  Custom Size overrides:  21 (Group_ao 1024px, FIRE_EXTINGUISHER_ao 1024px, Front_Alloy_004_ao 1024px, Front_Tyre005_006_ao 1024px, Group_001_ao 1024px, Rack_Black_ao 1024px ...)
   Keep Original:          3
-  Node.js pass said:      custom-size resized to 1024px; re-compressed with Draco
-  Scaled inside Blender:  20 texture(s) the Node.js pass had left too big
+  Node.js pass said:      custom-size resized to 1024px; custom-size resized to 2048px; re-compressed with Draco
+  Scaled inside Blender:  21 texture(s) the Node.js pass had left too big
 
 ======================================================================
 MATERIALS / DRAW CALLS
@@ -223,8 +222,8 @@ Categories: 1   Options: 3
 ======================================================================
 CAMERAS
 ======================================================================
-Zoom range: 4.883 - 11.469
-Floor Z: 0.7184   Roof Z: None
+Zoom range: 4.883 - 11.878
+Floor Z: 0.9258   Roof Z: None
 Static cameras: 4  (Free: 1, Locked: 3)
   - DASHCAM  [zoom_pan]
   - FREECAM  [free]
