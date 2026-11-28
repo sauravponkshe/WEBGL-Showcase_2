@@ -4,9 +4,7 @@
     "BODYPAINT": [
       "CARPAINT_METALLIC_1_GLTF",
       "CARPAINT_METALLIC_2_GLTF",
-      "CARPAINT_METALLIC_3_GLTF",
-      "CARPAINT_METALLIC_1_GLTF.002",
-      "CARPAINT_METALLIC_1_GLTF.003"
+      "CARPAINT_METALLIC_3_GLTF"
     ],
     "BODYPAINTWITHAO": [
       "CARPAINT_METALLIC_1_GLTF.001",
@@ -36,9 +34,7 @@
     "BODYPAINT": [
       "CARPAINT_METALLIC_1_GLTF",
       "CARPAINT_METALLIC_2_GLTF",
-      "CARPAINT_METALLIC_3_GLTF",
-      "CARPAINT_METALLIC_1_GLTF.002",
-      "CARPAINT_METALLIC_1_GLTF.003"
+      "CARPAINT_METALLIC_3_GLTF"
     ],
     "BODYPAINTWITHAO": [
       "CARPAINT_METALLIC_1_GLTF.001",
@@ -66,6 +62,94 @@
     "items": []
   },
   "mat_colors": {
+    "CARPAINT_METALLIC_2_GLTF.001": {
+      "color": [
+        0.6583749651908875,
+        0.6583749651908875,
+        0.6583749651908875
+      ],
+      "metallic": 0.1329,
+      "roughness": 0.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "clearcoat": 0.5,
+      "clearcoatRoughness": 0.65,
+      "sheen": 0.0,
+      "sheenRoughness": 0.0,
+      "transmission": 0.0,
+      "ior": 1.0,
+      "specularIntensity": 0.2734
+    },
+    "GLASS_4_GLTF.002": {
+      "color": [
+        0.22691115736961365,
+        0.22691115736961365,
+        0.22691115736961365
+      ],
+      "metallic": 0.0,
+      "roughness": 0.0,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "clearcoat": 1.0,
+      "clearcoatRoughness": 0.0,
+      "sheen": 0.0,
+      "sheenRoughness": 0.0,
+      "transmission": 1.0,
+      "ior": 4.45,
+      "specularIntensity": 0.5
+    },
+    "CARPAINT_METALLIC_1_GLTF": {
+      "color": [
+        0.07421360164880753,
+        0.06847819685935974,
+        0.06847819685935974
+      ],
+      "metallic": 0.25,
+      "roughness": 0.3,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "clearcoat": 1.0,
+      "clearcoatRoughness": 0.2077,
+      "sheen": 0.0,
+      "sheenRoughness": 0.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "specularIntensity": 1.0
+    },
+    "CARPAINT_METALLIC_2_GLTF": {
+      "color": [
+        0.6583749651908875,
+        0.6583749651908875,
+        0.6583749651908875
+      ],
+      "metallic": 0.113,
+      "roughness": 0.5,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "clearcoat": 0.5,
+      "clearcoatRoughness": 0.65,
+      "sheen": 0.0,
+      "sheenRoughness": 0.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "specularIntensity": 0.2734
+    },
     "Material.003": {
       "color": [
         0.800000011920929,
@@ -88,33 +172,55 @@
       "ior": 1.5,
       "specularIntensity": 0.5
     },
-    "CARPAINT_METALLIC_1_GLTF.003": {
+    "GLASS_4_GLTF": {
       "color": [
-        0.051269471645355225,
-        0.04518623277544975,
-        0.043735045939683914
+        0.02809673361480236,
+        0.02809673361480236,
+        0.02809673361480236
       ],
-      "metallic": 0.25,
-      "roughness": 0.3,
+      "metallic": 0.0,
+      "roughness": 0.0,
       "emissive": [
         1.0,
         1.0,
         1.0
       ],
       "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
+      "clearcoat": 0.2054,
+      "clearcoatRoughness": 0.0,
       "sheen": 0.0,
       "sheenRoughness": 0.0,
-      "transmission": 0.0,
+      "transmission": 1.0,
+      "ior": 1.4,
+      "specularIntensity": 0.2
+    },
+    "Orange.001": {
+      "color": [
+        0.8057554364204407,
+        0.3130273222923279,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.0,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissiveIntensity": 0.0,
+      "clearcoat": 0.0,
+      "clearcoatRoughness": 0.03,
+      "sheen": 0.0,
+      "sheenRoughness": 0.5,
+      "transmission": 1.0,
       "ior": 1.5,
       "specularIntensity": 0.5
     },
     "CARPAINT_METALLIC_3_GLTF.001": {
       "color": [
-        0.008568127639591694,
-        0.014443841762840748,
-        0.026241226121783257
+        0.0001,
+        0.0168,
+        0.05931
       ],
       "metallic": 0.3776,
       "roughness": 0.0,
@@ -126,6 +232,50 @@
       "emissiveIntensity": 0.0,
       "clearcoat": 1.0,
       "clearcoatRoughness": 0.126,
+      "sheen": 0.0,
+      "sheenRoughness": 0.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "specularIntensity": 0.0498
+    },
+    "Orange_Blinkers.001": {
+      "color": [
+        0.8069524765014648,
+        0.3139888048171997,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.0,
+      "emissive": [
+        0.8069524765014648,
+        0.3139888048171997,
+        0.0
+      ],
+      "emissiveIntensity": 15.0,
+      "clearcoat": 0.0,
+      "clearcoatRoughness": 0.03,
+      "sheen": 0.0,
+      "sheenRoughness": 0.5,
+      "transmission": 1.0,
+      "ior": 1.5,
+      "specularIntensity": 0.5
+    },
+    "CARPAINT_METALLIC_3_GLTF": {
+      "color": [
+        0.0001,
+        0.0168,
+        0.05931
+      ],
+      "metallic": 0.3776,
+      "roughness": 0.5,
+      "emissive": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveIntensity": 0.0,
+      "clearcoat": 1.0,
+      "clearcoatRoughness": 0.2077,
       "sheen": 0.0,
       "sheenRoughness": 0.0,
       "transmission": 0.0,
@@ -154,33 +304,11 @@
       "ior": 1.5,
       "specularIntensity": 0.5
     },
-    "CARPAINT_METALLIC_1_GLTF": {
-      "color": [
-        0.051270171999931335,
-        0.048488833010196686,
-        0.0478077158331871
-      ],
-      "metallic": 0.25,
-      "roughness": 0.3,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
     "CARPAINT_METALLIC_1_GLTF.001": {
       "color": [
-        0.051270171999931335,
-        0.048488833010196686,
-        0.0478077158331871
+        0.08650047332048416,
+        0.08021985739469528,
+        0.08021985739469528
       ],
       "metallic": 0.25,
       "roughness": 0.2,
@@ -196,189 +324,17 @@
       "sheenRoughness": 0.0,
       "transmission": 0.0,
       "ior": 1.5,
-      "specularIntensity": 0.75
-    },
-    "GLASS_4_GLTF": {
-      "color": [
-        0.02809673361480236,
-        0.02809673361480236,
-        0.02809673361480236
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.2054,
-      "clearcoatRoughness": 0.0,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 1.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "Orange_Blinkers.001": {
-      "color": [
-        0.8069524765014648,
-        0.3139888048171997,
-        0.0
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        0.8069524765014648,
-        0.3139888048171997,
-        0.0
-      ],
-      "emissiveIntensity": 15.0,
-      "clearcoat": 0.0,
-      "clearcoatRoughness": 0.03,
-      "sheen": 0.0,
-      "sheenRoughness": 0.5,
-      "transmission": 1.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "CARPAINT_METALLIC_2_GLTF.001": {
-      "color": [
-        0.6583749651908875,
-        0.6583749651908875,
-        0.6583749651908875
-      ],
-      "metallic": 0.1329,
-      "roughness": 0.0,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.5,
-      "clearcoatRoughness": 0.65,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.0,
-      "specularIntensity": 0.2734
-    },
-    "CARPAINT_METALLIC_2_GLTF": {
-      "color": [
-        0.6583749651908875,
-        0.6583749651908875,
-        0.6583749651908875
-      ],
-      "metallic": 0.113,
-      "roughness": 0.5,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.5,
-      "clearcoatRoughness": 0.65,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.2734
-    },
-    "CARPAINT_METALLIC_3_GLTF": {
-      "color": [
-        0.008568127639591694,
-        0.014443841762840748,
-        0.026241226121783257
-      ],
-      "metallic": 0.3776,
-      "roughness": 0.5,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.0498
-    },
-    "GLASS_4_GLTF.002": {
-      "color": [
-        0.22691115736961365,
-        0.22691115736961365,
-        0.22691115736961365
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.0,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 1.0,
-      "ior": 4.45,
-      "specularIntensity": 0.5
-    },
-    "Orange.001": {
-      "color": [
-        0.8057554364204407,
-        0.3130273222923279,
-        0.0
-      ],
-      "metallic": 0.0,
-      "roughness": 0.0,
-      "emissive": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 0.0,
-      "clearcoatRoughness": 0.03,
-      "sheen": 0.0,
-      "sheenRoughness": 0.5,
-      "transmission": 1.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
-    },
-    "CARPAINT_METALLIC_1_GLTF.002": {
-      "color": [
-        0.051269471645355225,
-        0.04518623277544975,
-        0.043735045939683914
-      ],
-      "metallic": 0.25,
-      "roughness": 0.3,
-      "emissive": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "emissiveIntensity": 0.0,
-      "clearcoat": 1.0,
-      "clearcoatRoughness": 0.2077,
-      "sheen": 0.0,
-      "sheenRoughness": 0.0,
-      "transmission": 0.0,
-      "ior": 1.5,
-      "specularIntensity": 0.5
+      "specularIntensity": 1.0
     }
   },
   "mat_bc": {
     "INFOTAINMENT SCREEN.001": {
       "b": 3.0,
       "c": 1.0
+    },
+    "Material #948427": {
+      "b": 1.4807,
+      "c": 0.946
     },
     "PASS_SEAT.001": {
       "b": 2.5,
@@ -402,7 +358,10 @@
     },
     "METAL_GRID_1_GLTF": {
       "b": 3.0,
-      "c": 0.8
+      "c": 0.8,
+      "fa": 1.43,
+      "fe": 1.0,
+      "fp": 1.5
     },
     "MILKY.001": {
       "b": 1.0,
@@ -637,7 +596,7 @@
       "desktop": {
         "enabled": true,
         "res": "full",
-        "type": "material",
+        "type": "selective",
         "match_size": true,
         "ref_width": 1920
       },
@@ -708,66 +667,12 @@
     },
     "filters": [
       {
-        "name": "Normal",
-        "filter_type": "NORMAL",
-        "intensity": 1.0,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Black & White",
-        "filter_type": "BW",
-        "intensity": 0.5,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
         "name": "Dramatic",
         "filter_type": "DRAMATIC",
         "intensity": 0.1,
         "hue": 0.0,
         "saturation": 0.0,
         "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Pastel",
-        "filter_type": "PASTEL",
-        "intensity": 0.5,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Noir",
-        "filter_type": "NOIR",
-        "intensity": 0.5,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Cross Process",
-        "filter_type": "CROSS_PROCESS",
-        "intensity": 1.0,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.0,
-        "brightness": 0.0
-      },
-      {
-        "name": "Custom",
-        "filter_type": "CUSTOM",
-        "intensity": 1.0,
-        "hue": 0.0,
-        "saturation": 0.0,
-        "contrast": 0.1528,
         "brightness": 0.0
       }
     ],
@@ -797,7 +702,7 @@
   "camera": {
     "orbit_damping": 0.25,
     "zoom_min": 4.883,
-    "zoom_max": 11.878,
+    "zoom_max": 9.583,
     "zoom_min_offset": [
       0.0,
       -0.0
@@ -855,7 +760,7 @@
         }
       ]
     },
-    "focal_length_mm": 45.0,
+    "focal_length_mm": 35.0,
     "sensor_width_mm": 36.0,
     "roof_z": null
   },
@@ -906,7 +811,7 @@
       "default": true,
       "environment": null,
       "light": null,
-      "filter_index": -1,
+      "filter_index": 0,
       "ambient_color": [
         1.0,
         1.0,
@@ -1827,7 +1732,7 @@
   "cameras": {
     "fly_duration": 1.2,
     "zoom_min": 4.883,
-    "zoom_max": 11.878,
+    "zoom_max": 9.583,
     "zoom_min_offset": [
       0.0,
       -0.0
@@ -1883,9 +1788,9 @@
       {
         "name": "FREECAM",
         "position": [
-          -10.7386,
-          1.0969,
-          5.0501
+          -8.6822,
+          1.1366,
+          4.018
         ],
         "target": [
           0.0,
@@ -1901,8 +1806,9 @@
         "hide_hotspot_dist": 0.0,
         "hide_image_dist": 0.0,
         "default": true,
-        "focal_length_mm": 45.0,
+        "focal_length_mm": 35.0,
         "sensor_width_mm": 36.0,
+        "allow_pan": true,
         "hide_items": [
           {
             "name": "IMG_SEQUENCE_DASHCAM_IN",
@@ -1936,8 +1842,7 @@
               0.7004
             ]
           }
-        ],
-        "allow_pan": true
+        ]
       },
       {
         "name": "FIRSTROW",
@@ -1963,6 +1868,14 @@
         "focal_length_mm": 20.0,
         "sensor_width_mm": 36.0,
         "hide_items": [
+          {
+            "name": "IMG_SEQUENCE_DASHCAM_GOING_IN",
+            "pos": [
+              -1.2213,
+              0.5183,
+              1.1614
+            ]
+          },
           {
             "name": "IMG_SEQUENCE_FIRST_ROW",
             "pos": [
@@ -2008,6 +1921,10 @@
         "default": false,
         "focal_length_mm": 20.0,
         "sensor_width_mm": 36.0,
+        "look": {
+          "zoom_in": 2.0,
+          "zoom_out": 1.0
+        },
         "hide_items": [
           {
             "name": "IMG_SEQUENCE_FREECAM",
@@ -2017,11 +1934,7 @@
               0.7004
             ]
           }
-        ],
-        "look": {
-          "zoom_in": 2.0,
-          "zoom_out": 1.0
-        }
+        ]
       }
     ],
     "cinematic": {
@@ -2035,5 +1948,38 @@
       -0.0
     ]
   },
-  "section_view": {}
+  "section_view": {},
+  "viewer_hdri": {
+    "world": {
+      "rotation_deg": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "shift": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "radius": null,
+        "enabled": false
+      }
+    },
+    "materials": {
+      "METAL_GRID_1_GLTF": {
+        "linked": true,
+        "rotation_deg": {
+          "x": -118,
+          "y": 31,
+          "z": -51
+        },
+        "shift": {
+          "x": -2.104,
+          "y": -2.646,
+          "z": -2.048,
+          "radius": 53.535,
+          "enabled": true
+        }
+      }
+    }
+  }
 }

@@ -3,7 +3,7 @@
 PONKFIGURATOR PRO — Export Report — Highest
 ======================================================================
 File: E:\URBANIA\EXPORT_LWB\Highest\26566b275491.gltf
-Generated: 2026-11-28 04:10:14
+Generated: 2026-11-28 14:46:51
 Total size (this .gltf + its .bin + every texture file): 46.20 MB
 
 ======================================================================
@@ -35,15 +35,15 @@ None: every animated object sits under its own ANIM_ empty.
 SIZE BREAKDOWN (approximate — see notes)
 ======================================================================
 Geometry (vertex/index buffers): 0 B
-Textures (loose files, External Textures mode):    22.50 MB
+Textures (loose files, External Textures mode):    22.51 MB
 Unaccounted (other bufferViews): 23.12 MB  — sparse accessor data, custom extensions, etc.; not a bug, just outside this report's simple split
 Note: split is by bufferView/file reference (accessor->geometry, image->texture) — an approximation, not an exact byte-by-byte accounting.
 
 ======================================================================
 GEOMETRY
 ======================================================================
-Meshes: 418   Primitives: 500
-Triangles: 4,600,004   Vertices: 4,135,655
+Meshes: 418   Primitives: 501
+Triangles: 4,600,005   Vertices: 4,135,673
 Draco compression: ACTIVE
 
 ======================================================================
@@ -57,7 +57,7 @@ Carpaint_Normal                          image/ktx2   linear       1024x1024    
 Tex_GROUNDSHADOW_1                       image/ktx2   sRGB          1024x504    11      12.5 KB     672.0 KB
 Tex_GROUNDSHADOW_2                       image/ktx2   sRGB          1024x504    11      11.2 KB     672.0 KB
 Image_2.001                              image/ktx2   linear       2048x2048    12      4.26 MB      5.33 MB
-Group_002_ao                             image/ktx2   linear       1024x1024    11      87.3 KB      1.33 MB
+Group_002_ao                             image/ktx2   linear       1024x1024    11      87.8 KB      1.33 MB
 Group_005_ao                             image/ktx2   linear         512x512    10      33.3 KB     341.3 KB
 Group_006_ao                             image/ktx2   linear       2048x2048    12     244.1 KB      5.33 MB
 Group_ao                                 image/ktx2   linear       1024x1024    11     107.0 KB      1.33 MB
@@ -87,7 +87,7 @@ Image_44                                 image/ktx2   sRGB         2048x2048    
 FRONT_STICKER_SPEC                       image/ktx2   linear         256x256     9       2.5 KB      85.3 KB
 Image_61                                 image/ktx2   sRGB           512x512    10       8.5 KB     341.3 KB
 Rack_Black_ao                            image/ktx2   linear       1024x1024    11      71.1 KB      1.33 MB
-Rack_Black_002_ao                        image/ktx2   linear       2048x2048    12     466.2 KB      5.33 MB
+Rack_Black_002_ao                        image/ktx2   linear       2048x2048    12     467.2 KB      5.33 MB
 Fabric01_1K_Normal                       image/ktx2   linear       1024x1024    11      1.02 MB      1.33 MB
 Rack_White_ao                            image/ktx2   linear       1024x1024    11      70.0 KB      1.33 MB
 RADIATOR_GRILL_Geometrical_Set_1_ao      image/ktx2   linear       1024x1024    11     126.7 KB      1.33 MB
@@ -154,8 +154,8 @@ Texture resize pass for this file:
 ======================================================================
 MATERIALS / DRAW CALLS
 ======================================================================
-Materials: 240
-Primitives (mesh x material combinations): 500
+Materials: 242
+Primitives (mesh x material combinations): 501
 Draw calls track distinct MATERIALS actually drawn, not primitive count directly — primitives sharing one material can still batch; this is an upper-bound proxy, not a live measurement.
 
 ======================================================================
@@ -222,7 +222,7 @@ Categories: 1   Options: 3
 ======================================================================
 CAMERAS
 ======================================================================
-Zoom range: 4.883 - 11.878
+Zoom range: 4.883 - 9.583
 Floor Z: 0.9258   Roof Z: None
 Static cameras: 4  (Free: 1, Locked: 3)
   - DASHCAM  [zoom_pan]
