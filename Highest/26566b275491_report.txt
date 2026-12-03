@@ -3,8 +3,8 @@
 PONKFIGURATOR PRO — Export Report — Highest
 ======================================================================
 File: E:\URBANIA\EXPORT_LWB\Highest\26566b275491.gltf
-Generated: 2026-11-28 14:46:51
-Total size (this .gltf + its .bin + every texture file): 46.20 MB
+Generated: 2026-12-03 22:38:41
+Total size (this .gltf + its .bin + every texture file): 46.61 MB
 
 ======================================================================
 EXPORT CONFIGURATION
@@ -35,22 +35,22 @@ None: every animated object sits under its own ANIM_ empty.
 SIZE BREAKDOWN (approximate — see notes)
 ======================================================================
 Geometry (vertex/index buffers): 0 B
-Textures (loose files, External Textures mode):    22.51 MB
-Unaccounted (other bufferViews): 23.12 MB  — sparse accessor data, custom extensions, etc.; not a bug, just outside this report's simple split
+Textures (loose files, External Textures mode):    22.52 MB
+Unaccounted (other bufferViews): 23.49 MB  — sparse accessor data, custom extensions, etc.; not a bug, just outside this report's simple split
 Note: split is by bufferView/file reference (accessor->geometry, image->texture) — an approximation, not an exact byte-by-byte accounting.
 
 ======================================================================
 GEOMETRY
 ======================================================================
-Meshes: 418   Primitives: 501
-Triangles: 4,600,005   Vertices: 4,135,673
+Meshes: 424   Primitives: 519
+Triangles: 4,603,365   Vertices: 4,136,548
 Draco compression: ACTIVE
 
 ======================================================================
 TEXTURES
 ======================================================================
 KTX2 (GPU-compressed) active: YES
-Texture count: 89
+Texture count: 90
 Name                                     Format       Colorspace        Size  Mips    Disk size    Est. VRAM
 Carpaint_Clearcoat                       image/ktx2   linear       1024x1024    11      1.09 MB      1.33 MB
 Carpaint_Normal                          image/ktx2   linear       1024x1024    11      1.09 MB      1.33 MB
@@ -60,7 +60,7 @@ Image_2.001                              image/ktx2   linear       2048x2048    
 Group_002_ao                             image/ktx2   linear       1024x1024    11      87.8 KB      1.33 MB
 Group_005_ao                             image/ktx2   linear         512x512    10      33.3 KB     341.3 KB
 Group_006_ao                             image/ktx2   linear       2048x2048    12     244.1 KB      5.33 MB
-Group_ao                                 image/ktx2   linear       1024x1024    11     107.0 KB      1.33 MB
+Group_ao                                 image/ktx2   linear       1024x1024    11     107.9 KB      1.33 MB
 Image_21                                 image/ktx2   sRGB           512x512    10       5.9 KB     341.3 KB
 Image_18                                 image/ktx2   sRGB         1024x1024    11      22.9 KB      1.33 MB
 Image_19                                 image/ktx2   sRGB         1024x1024    11      57.7 KB      1.33 MB
@@ -68,7 +68,7 @@ Image_55                                 image/ktx2   sRGB           512x512    
 Image_56                                 image/ktx2   sRGB         1024x1024    11      63.5 KB      1.33 MB
 FIRE_EXTINGUISHER_ao                     image/ktx2   linear       1024x1024    11      72.1 KB      1.33 MB
 Normal_GrainedPlastic                    image/ktx2   linear         740x740    10      90.4 KB     713.0 KB
-FOOTSTEP_ao                              image/ktx2   linear       1024x1024    11      84.1 KB      1.33 MB
+FOOTSTEP_ao                              image/ktx2   linear       1024x1024    11      83.4 KB      1.33 MB
 Front_Alloy_004_ao                       image/ktx2   linear       1024x1024    11      61.2 KB      1.33 MB
 Image_38                                 image/ktx2   sRGB           512x512    10      47.4 KB     341.3 KB
 Image_39                                 image/ktx2   linear       1024x1024    11     753.3 KB      1.33 MB
@@ -86,7 +86,7 @@ Object127817_ao                          image/ktx2   linear       2048x2048    
 Image_44                                 image/ktx2   sRGB         2048x2048    12     260.4 KB      5.33 MB
 FRONT_STICKER_SPEC                       image/ktx2   linear         256x256     9       2.5 KB      85.3 KB
 Image_61                                 image/ktx2   sRGB           512x512    10       8.5 KB     341.3 KB
-Rack_Black_ao                            image/ktx2   linear       1024x1024    11      71.1 KB      1.33 MB
+Rack_Black_ao                            image/ktx2   linear       1024x1024    11      71.9 KB      1.33 MB
 Rack_Black_002_ao                        image/ktx2   linear       2048x2048    12     467.2 KB      5.33 MB
 Fabric01_1K_Normal                       image/ktx2   linear       1024x1024    11      1.02 MB      1.33 MB
 Rack_White_ao                            image/ktx2   linear       1024x1024    11      70.0 KB      1.33 MB
@@ -115,10 +115,10 @@ Steering_001_ao                          image/ktx2   linear       1024x1024    
 Steering_002_ao                          image/ktx2   linear       1024x1024    11      98.5 KB      1.33 MB
 Steering_003_ao                          image/ktx2   linear       1024x1024    11      74.3 KB      1.33 MB
 Steering_004_ao                          image/ktx2   linear       1024x1024    11      67.4 KB      1.33 MB
-Object127784_002_ao                      image/ktx2   linear       2048x2048    12     337.4 KB      5.33 MB
+Object127784_002_ao                      image/ktx2   linear       2048x2048    12     340.9 KB      5.33 MB
 Image_29.001                             image/ktx2   sRGB         2048x2048    12     107.1 KB      5.33 MB
 Image_31                                 image/ktx2   linear       2048x2048    12     647.1 KB      5.33 MB
-Object127784.002_ao-Image_33             image/ktx2   linear       1024x1024    11     113.3 KB      1.33 MB
+Object127784.002_ao-Image_33             image/ktx2   linear       1024x1024    11     114.4 KB      1.33 MB
 Image_32                                 image/ktx2   sRGB         2048x2048    12     536.9 KB      5.33 MB
 Pasanger_Seat_012_ao                     image/ktx2   linear       2048x2048    12     288.1 KB      5.33 MB
 Image_35.002                             image/ktx2   sRGB         2048x2048    12     106.2 KB      5.33 MB
@@ -132,7 +132,7 @@ Image_23                                 image/ktx2   sRGB         2048x2048    
 Image_25                                 image/ktx2   linear       2048x2048    12     663.3 KB      5.33 MB
 Image_26                                 image/ktx2   sRGB         2048x2048    12     431.8 KB      5.33 MB
 Open_body_144_ao                         image/ktx2   linear       1024x1024    11     104.2 KB      1.33 MB
-SEATSYSTEMAO_ao                          image/ktx2   linear       1024x1024    11      98.2 KB      1.33 MB
+SEATSYSTEMAO_ao                          image/ktx2   linear       1024x1024    11      99.0 KB      1.33 MB
 SEAT_SYSTEM_TWIN_PASSENGER_RECLINE_SEAT_ image/ktx2   linear       1024x1024    11     113.4 KB      1.33 MB
 Seat_Accesories_2_001_ao                 image/ktx2   linear       1024x1024    11     136.3 KB      1.33 MB
 Image_53                                 image/ktx2   sRGB         1024x1024    11     121.3 KB      1.33 MB
@@ -141,8 +141,9 @@ HEAD_LAMP_Chrome_002_ao                  image/ktx2   linear       2048x2048    
 Plane_005_ao                             image/ktx2   linear         512x512    10      27.6 KB     341.3 KB
 polySurface4_001_ao                      image/ktx2   linear       2048x2048    12     272.6 KB      5.33 MB
 Image_43                                 image/ktx2   sRGB         1024x1024    11      63.7 KB      1.33 MB
+battery_disabled_icon                    image/ktx2   sRGB           512x512    10      10.2 KB     341.3 KB
 
-Estimated total VRAM for textures: 210.30 MB  (from real pixel sizes where the file could be read)
+Estimated total VRAM for textures: 210.64 MB  (from real pixel sizes where the file could be read)
 
 Texture resize pass for this file:
   Tier resize:            off
@@ -154,14 +155,14 @@ Texture resize pass for this file:
 ======================================================================
 MATERIALS / DRAW CALLS
 ======================================================================
-Materials: 242
-Primitives (mesh x material combinations): 501
+Materials: 245
+Primitives (mesh x material combinations): 519
 Draw calls track distinct MATERIALS actually drawn, not primitive count directly — primitives sharing one material can still batch; this is an upper-bound proxy, not a live measurement.
 
 ======================================================================
 ANIMATIONS (this file)
 ======================================================================
-Clips: 12
+Clips: 15
   - ANIM_PASS_DOOR_NLA
   - ANIM_DRIVER_DOOR_NLA
   - ANIM_HOSE_LH
@@ -174,6 +175,9 @@ Clips: 12
   - ANIM_RR_DOOR_RH_STEP1_NLA
   - ANIM_RR_DOOR_RH_STEP2_NLA
   - ANIM_SLIDING_NLA
+  - ANIM_Mesh.109Action
+  - ANIM_HANDLE_ROTAction.001
+  - ANIM_Empty.011Action
 
 Configurator-driven animation triggers (material): 3
   - REAR INDICATOR  (trigger: None)
@@ -224,11 +228,12 @@ CAMERAS
 ======================================================================
 Zoom range: 4.883 - 9.583
 Floor Z: 0.9258   Roof Z: None
-Static cameras: 4  (Free: 1, Locked: 3)
+Static cameras: 5  (Free: 1, Locked: 4)
   - DASHCAM  [zoom_pan]
   - FREECAM  [free]
   - FIRSTROW  [zoom_pan]
   - REARSEAT  [zoom_pan]
+  - DRIVERCAM  [zoom_pan]
 Turntable: off
 
 ======================================================================

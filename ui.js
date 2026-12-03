@@ -1241,6 +1241,8 @@ function _fireStep(step) {
       window._wceActivePPFilter=item.filter_type;
       qsa('.pb2').forEach(x=>{ if(x.dataset.pf!==undefined) x.classList.toggle('active', x.dataset.pfn===item.name); });
     }
+  } else if (action_type === 'stop_anim') {
+    if (action_name && typeof window._wceStopAnim === 'function') window._wceStopAnim(step.stop_kind, action_name);
   } else if (action_type === 'variant') {
     if (target_name && typeof applyVariant === 'function') applyVariant(target_name);
   } else if (action_type === 'ocean') {
@@ -1261,18 +1263,112 @@ function _fireStep(step) {
     if (action_name) flyToAnimState((action_type === 'combo' ? 'combo:' : 'control:') + action_name, target_state ?? 1);
   }
 }
-async function _runSteps(steps) {
+const _seqCtx = {};
+function _wceSeqNewCtx(kind, name, parent) {
+  const c = {kind: kind, name: name, parent: parent || null, children: new Set(), gate: null, cancelled: false, waitN: 0};
+  if (parent) parent.children.add(c);
+  return c;
+}
+function _wceSeqPaintBtn(c) {
+  if (!c || !c.name) return;
+  const sel = c.kind === 'cam' ? '.camseq-btn[data-seq]' : '.anim-btn[data-seq-name]';
+  document.querySelectorAll(sel).forEach(el => {
+    if ((c.kind === 'cam' ? el.dataset.seq : el.dataset.seqName) !== c.name) return;
+    const lab = el.querySelector('span') || el;
+    if (c.waitN > 0) {
+      if (el.dataset.wceOrig === undefined) el.dataset.wceOrig = lab.textContent;
+      lab.textContent = 'Next ▸';
+      el.classList.add('wce-seq-waiting');
+    } else if (el.dataset.wceOrig !== undefined) {
+      lab.textContent = el.dataset.wceOrig;
+      delete el.dataset.wceOrig;
+      el.classList.remove('wce-seq-waiting');
+    }
+  });
+}
+function _wceSeqWaitUI(ctx, d) {
+  for (let c = ctx; c; c = c.parent) { c.waitN = Math.max(0, (c.waitN || 0) + d); _wceSeqPaintBtn(c); }
+}
+function _wceSeqGate(ctx, kind, ms) {
+  return new Promise(res => {
+    if (ctx.cancelled) { res(false); return; }
+    const g = {kind: kind, timer: 0, finished: false};
+    g.done = ok => {
+      if (g.finished) return;
+      g.finished = true;
+      clearTimeout(g.timer);
+      if (ctx.gate === g) ctx.gate = null;
+      if (kind === 'click') _wceSeqWaitUI(ctx, -1);
+      res(ok);
+    };
+    ctx.gate = g;
+    if (kind === 'timer') g.timer = setTimeout(() => g.done(true), Math.max(0, ms || 0));
+    else _wceSeqWaitUI(ctx, +1);
+  });
+}
+function _wceSeqContinue(ctx) {
+  let any = false;
+  if (ctx.gate && ctx.gate.kind === 'click') { ctx.gate.done(true); any = true; }
+  ctx.children.forEach(ch => { if (_wceSeqContinue(ch)) any = true; });
+  return any;
+}
+function _wceSeqCancel(ctx) {
+  if (!ctx) return;
+  ctx.cancelled = true;
+  if (ctx.gate) ctx.gate.done(false);
+  ctx.children.forEach(ch => _wceSeqCancel(ch));
+}
+window._wceSeqNewCtx = _wceSeqNewCtx;
+window._wceSeqContinue = _wceSeqContinue;
+window._wceSeqCancel = _wceSeqCancel;
+async function _wceRunSubSequence(name, parent) {
+  const seq = ((CFG.animations || {}).sequences || []).find(s => s.name === name);
+  if (!seq || !seq.steps || !seq.steps.length) return;
+  let depth = 0;
+  for (let c = parent; c; c = c.parent) {
+    depth++;
+    if (c.kind === 'seq' && c.name === name) { console.warn('[WCE] Sequence "' + name + '" would play itself: step skipped'); return; }
+  }
+  if (depth > 8) { console.warn('[WCE] Sequences nested too deep: step skipped'); return; }
+  const ctx = _wceSeqNewCtx('seq', name, parent);
+  const prev = _seqCtx[name];
+  _seqCtx[name] = ctx;
+  _seqRunning[name] = (_seqRunning[name] || 0) + 1;
+  try {
+    await _runSteps(seq.steps, ctx);
+  } finally {
+    parent.children.delete(ctx);
+    _seqRunning[name] = Math.max(0, (_seqRunning[name] || 1) - 1);
+    if (_seqCtx[name] === ctx) { if (prev && _seqRunning[name]) _seqCtx[name] = prev; else delete _seqCtx[name]; }
+  }
+}
+function _wceIsRepeatStep(st) {
+  return (st.action_type === 'control' || st.action_type === 'combo') && (st.playback_mode === 'pingpong' || st.playback_mode === 'loop') && st.repeat !== undefined && !!st.action_name;
+}
+async function _runSteps(steps, ctx) {
   if (!steps || !steps.length) return;
+  if (!ctx) ctx = _wceSeqNewCtx('anon', '', null);
   let i = 0;
     while (i < steps.length) {
+      if (ctx.cancelled) return;
       const group = [steps[i]];
       let j = i + 1;
       while (j < steps.length && steps[j].together) {
         group.push(steps[j]); j++;
       }
+      const _mode = group[0].start || 'auto';
+      if (_mode === 'timer') { if (!(await _wceSeqGate(ctx, 'timer', (+group[0].start_delay || 0) * 1000))) return; }
+      else if (_mode === 'click') { if (!(await _wceSeqGate(ctx, 'click'))) return; }
       const before = new Set(Object.keys(_segWatch));
-      group.forEach(st => _fireStep(st));
+      const subs = [];
+      const reps = [];
+      group.forEach(st => {
+        if (st.action_type === 'sequence') { if (st.target_name) subs.push(_wceRunSubSequence(st.target_name, ctx)); }
+        else if (_wceIsRepeatStep(st)) reps.push(st);
+        else _fireStep(st);
+      });
       const newKeys = Object.keys(_segWatch).filter(k => !before.has(k));
+      reps.forEach(st => { if (typeof window._wceRepeatAnim === 'function') subs.push(window._wceRepeatAnim(st, ctx)); });
       const hasFlyto = group.some(st => st.action_type === 'flyto');
       await new Promise(res => {
         if (newKeys.length === 0 && !hasFlyto) { setTimeout(res, 60); return; }
@@ -1287,6 +1383,7 @@ async function _runSteps(steps) {
         };
         setTimeout(poll, 16);
       });
+      if (subs.length) await Promise.all(subs);
       i = j;
     }
 }
@@ -1295,12 +1392,19 @@ async function executeSequence(seqName) {
   const seqs = (CFG.animations||{}).sequences || [];
   const seq  = seqs.find(s => s.name === seqName);
   if (!seq || !seq.steps || !seq.steps.length) return;
-  if (_seqRunning[seqName]) return;
-  _seqRunning[seqName] = true;
+  if (_seqRunning[seqName]) {
+    const running = _seqCtx[seqName];
+    if (running) _wceSeqContinue(running);
+    return;
+  }
+  const ctx = _wceSeqNewCtx('seq', seqName, null);
+  _seqCtx[seqName] = ctx;
+  _seqRunning[seqName] = 1;
   try {
-    await _runSteps(seq.steps);
+    await _runSteps(seq.steps, ctx);
   } finally {
-    _seqRunning[seqName] = false;
+    _seqRunning[seqName] = 0;
+    if (_seqCtx[seqName] === ctx) delete _seqCtx[seqName];
   }
 }
 function buildSequenceUI() {
@@ -3966,7 +4070,7 @@ window._wceColorSelDefaults = _wceColorSelDefaults;
   'use strict';
   const FX = {
     cameras: { exterior: 'FREECAM', interior: 'DASHCAM' },                       // EXTERIOR / INTERIOR tab
-    seq:     { lightsOn: 'LAMP_ON', lightsOff: 'LAMP_OFF', doorsOpen: 'DOOR_OPEN', doorsClose: 'DOOR_CLOSED' },
+    seq:     { lightsOn: 'LAMP_ON', lightsOff: 'LAMP_OFF', doorsOpen: 'DOOR_OPEN', doorsClose: 'DOOR_CLOSED', seatBack: 'SEAT_RECLINE_BACK', seatFront: 'SEAT_RECLINE_FRONT', seatHotspot: 'SEAT_RECLINING' },
     // The three Force variants. Only the loaded one (selected: true) is shown as active; none of them is clickable (one model is loaded).
     variants: [ { label: 'Short Wheelbase' }, { label: 'Medium Wheelbase' }, { label: 'Long Wheelbase', selected: true } ],
     paintCategory: 'PAINTS',                                                      // which material-subset category fills COLOURS
@@ -4036,10 +4140,22 @@ window._wceColorSelDefaults = _wceColorSelDefaults;
     // ---- LIGHTS / DOORS: the sequences ------------------------------------------------------------
     const lights = makeToggle(FX.seq.lightsOn, FX.seq.lightsOff);
     const doors  = makeToggle(FX.seq.doorsOpen, FX.seq.doorsClose);
+    // Seat recline: ONE shared state drives the panel switch and the in-scene seat hotspot, so they always agree.
+    // The hotspot (SEAT_RECLINING) is routed through the same toggle: each tap flips Front <-> Back, and the switch follows.
+    const seatRun = makeToggle(FX.seq.seatBack, FX.seq.seatFront);
+    let seatBack = false;                                   // the seat starts upright (Front)
+    const seat = (back) => { seatBack = !!back; $('fx-seat-back').checked = seatBack; $('fx-seat-front').checked = !seatBack; seatRun(seatBack); };
+    const _execSeq = executeSequence;
+    executeSequence = function(name){
+      if (name === FX.seq.seatHotspot){ seat(!seatBack); return Promise.resolve(); }
+      return _execSeq.apply(this, arguments);
+    };
     $('fx-light-on').onchange   = () => { if ($('fx-light-on').checked)  lights(true);  };
     $('fx-light-off').onchange  = () => { if ($('fx-light-off').checked) lights(false); };
     $('fx-door-open').onchange  = () => { if ($('fx-door-open').checked)  doors(true);  };
     $('fx-door-close').onchange = () => { if ($('fx-door-close').checked) doors(false); };
+    $('fx-seat-back').onchange  = () => { if ($('fx-seat-back').checked)  seat(true);  };
+    $('fx-seat-front').onchange = () => { if ($('fx-seat-front').checked) seat(false); };
 
     // ---- EXTERIOR / INTERIOR tab: camera fly-to (click, so re-clicking the active tab flies back too) ----
     $('fx-exterior').onclick = () => flyToCamera(FX.cameras.exterior);

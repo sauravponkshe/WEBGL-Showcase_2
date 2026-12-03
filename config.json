@@ -1106,6 +1106,77 @@
         "extra_images": [],
         "kind": "control",
         "id": "control:HOSE_RH"
+      },
+      {
+        "name": "ANIM_SEAT_ROT",
+        "anim_type": "SCENE",
+        "states": 2,
+        "trigger": "button",
+        "hidden_ui": true,
+        "state_names": [
+          "Start",
+          "End"
+        ],
+        "state_fracs": [
+          0.0,
+          1.0
+        ],
+        "playback_mode": "LOOP",
+        "play_from_startup": false,
+        "play_from_startup_mobile": true,
+        "keep_playing": false,
+        "keep_playing_pause_sec": 1.0,
+        "extra_hotspots": [],
+        "extra_images": [],
+        "kind": "control",
+        "id": "control:ANIM_SEAT_ROT"
+      },
+      {
+        "name": "Mesh.109Action",
+        "anim_type": "SCENE",
+        "states": 2,
+        "trigger": "button",
+        "hidden_ui": true,
+        "state_names": [
+          "Start",
+          "End"
+        ],
+        "state_fracs": [
+          0.0,
+          1.0
+        ],
+        "playback_mode": "LOOP",
+        "play_from_startup": false,
+        "play_from_startup_mobile": true,
+        "keep_playing": false,
+        "keep_playing_pause_sec": 1.0,
+        "extra_hotspots": [],
+        "extra_images": [],
+        "kind": "control",
+        "id": "control:Mesh.109Action"
+      },
+      {
+        "name": "ANIM_HANDLE_ROTAction.001",
+        "anim_type": "SCENE",
+        "states": 2,
+        "trigger": "button",
+        "state_names": [
+          "Start",
+          "End"
+        ],
+        "state_fracs": [
+          0.0,
+          1.0
+        ],
+        "playback_mode": "LOOP",
+        "play_from_startup": false,
+        "play_from_startup_mobile": true,
+        "keep_playing": false,
+        "keep_playing_pause_sec": 1.0,
+        "extra_hotspots": [],
+        "extra_images": [],
+        "kind": "control",
+        "id": "control:ANIM_HANDLE_ROTAction.001"
       }
     ],
     "combos": [
@@ -1192,6 +1263,42 @@
           "control:HOSE_LH",
           "control:HOSE_RH"
         ]
+      },
+      {
+        "name": "Anim Set 2",
+        "members": [
+          "ANIM_SEAT_ROT",
+          "Mesh.109Action"
+        ],
+        "trigger": "button",
+        "states": 2,
+        "state_names": [
+          "Start",
+          "End"
+        ],
+        "member_fracs": {
+          "ANIM_SEAT_ROT": [
+            0.0,
+            1.0
+          ],
+          "Mesh.109Action": [
+            0.0,
+            1.0
+          ]
+        },
+        "playback_mode": "LOOP",
+        "play_from_startup": false,
+        "play_from_startup_mobile": true,
+        "keep_playing": false,
+        "keep_playing_pause_sec": 1.0,
+        "extra_hotspots": [],
+        "extra_images": [],
+        "kind": "combo",
+        "id": "combo:Anim Set 2",
+        "member_ids": [
+          "control:ANIM_SEAT_ROT",
+          "control:Mesh.109Action"
+        ]
       }
     ],
     "sequences": [
@@ -1233,6 +1340,57 @@
             "matgeo_action": "",
             "playback_mode": "once",
             "camera": "DASHCAM",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          }
+        ]
+      },
+      {
+        "name": "DRIVER_CAM",
+        "trigger": "image",
+        "label": "DRIVER_CAM",
+        "hotspot_object": "",
+        "hotspot_color": [
+          0.21,
+          0.62,
+          1.0
+        ],
+        "hotspot_scale": 0.25,
+        "mesh_trigger_objects": [],
+        "mesh_hover": null,
+        "image_file": "FrontSeat.png",
+        "image_opacity": 0.85,
+        "image_position": [
+          -1.2548,
+          1.0558,
+          -0.5079
+        ],
+        "image_rotation_x": 0.0,
+        "image_rotation_y": 0.0,
+        "image_rotation_z": 0.0,
+        "image_width": 0.11,
+        "image_height": 0.11,
+        "sound": "",
+        "steps": [
+          {
+            "together": false,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "flyto",
+            "action_name": "DRIVERCAM",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 1,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "once",
+            "repeat": 2,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "DRIVERCAM",
             "container_name": "",
             "container_material": "",
             "geo_toggle_chain": []
@@ -1343,7 +1501,7 @@
         "image_file": "Interior.png",
         "image_opacity": 0.85,
         "image_position": [
-          -1.1257,
+          -1.3182,
           1.169,
           0.0049
         ],
@@ -1698,6 +1856,245 @@
             "geo_toggle_chain": []
           }
         ]
+      },
+      {
+        "name": "SEAT_RECLINING",
+        "trigger": "image",
+        "label": "SEAT_RECLINING",
+        "hotspot_object": "",
+        "hotspot_color": [
+          0.21,
+          0.62,
+          1.0
+        ],
+        "hotspot_scale": 0.25,
+        "mesh_trigger_objects": [],
+        "mesh_hover": null,
+        "image_file": "Modern Reclining Chair Icon.jpg.png",
+        "image_opacity": 0.85,
+        "image_position": [
+          -0.4182,
+          0.3946,
+          0.1748
+        ],
+        "image_rotation_x": 0.0,
+        "image_rotation_y": 0.0,
+        "image_rotation_z": 0.0,
+        "image_width": 0.1128,
+        "image_height": 0.1128,
+        "sound": "",
+        "steps": [
+          {
+            "together": false,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "combo",
+            "action_name": "Anim Set 2",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 1,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "once",
+            "repeat": 2,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          },
+          {
+            "together": true,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "control",
+            "action_name": "ANIM_HANDLE_ROTAction.001",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 1,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "pingpong",
+            "repeat": 1,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          },
+          {
+            "together": false,
+            "start": "click",
+            "start_delay": 1.0,
+            "action_type": "combo",
+            "action_name": "Anim Set 2",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 0,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "once",
+            "repeat": 2,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          },
+          {
+            "together": true,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "control",
+            "action_name": "ANIM_HANDLE_ROTAction.001",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 1,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "pingpong",
+            "repeat": 1,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          }
+        ]
+      },
+      {
+        "name": "SEAT_RECLINE_BACK",
+        "trigger": "button",
+        "label": "SEAT_RECLINE_BACK",
+        "hotspot_object": "",
+        "hotspot_color": [
+          0.21,
+          0.62,
+          1.0
+        ],
+        "hotspot_scale": 0.25,
+        "mesh_trigger_objects": [],
+        "mesh_hover": null,
+        "sound": "",
+        "steps": [
+          {
+            "together": false,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "combo",
+            "action_name": "Anim Set 2",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 1,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "once",
+            "repeat": 2,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          },
+          {
+            "together": true,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "control",
+            "action_name": "ANIM_HANDLE_ROTAction.001",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 1,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "pingpong",
+            "repeat": 1,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          }
+        ]
+      },
+      {
+        "name": "SEAT_RECLINE_FRONT",
+        "trigger": "button",
+        "label": "SEAT_RECLINE_FRONT",
+        "hotspot_object": "",
+        "hotspot_color": [
+          0.21,
+          0.62,
+          1.0
+        ],
+        "hotspot_scale": 0.25,
+        "mesh_trigger_objects": [],
+        "mesh_hover": null,
+        "sound": "",
+        "steps": [
+          {
+            "together": false,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "combo",
+            "action_name": "Anim Set 2",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 0,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "once",
+            "repeat": 2,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          },
+          {
+            "together": true,
+            "start": "auto",
+            "start_delay": 1.0,
+            "action_type": "control",
+            "action_name": "ANIM_HANDLE_ROTAction.001",
+            "target_name": "",
+            "target_uid": "",
+            "target_state": 1,
+            "sound_action": "",
+            "matgeo_action": "",
+            "playback_mode": "pingpong",
+            "repeat": 1,
+            "repeat_forever": false,
+            "repeat_pause": 0.0,
+            "on_pause": "move_on",
+            "stop_kind": "control",
+            "camera": "",
+            "container_name": "",
+            "container_material": "",
+            "geo_toggle_chain": []
+          }
+        ]
       }
     ]
   },
@@ -1770,16 +2167,43 @@
           0.0092
         ],
         "lock": "zoom_pan",
+        "pivot_src": "auto",
         "transition": "dip",
         "fly_duration": 1.2,
         "ease_in": false,
         "ease_out": true,
         "dip_duration": 0.4,
-        "hide_hotspot_dist": 0.5,
-        "hide_image_dist": 0.5,
+        "hide_hotspot_dist": 0.0,
+        "hide_image_dist": 0.0,
         "default": false,
         "focal_length_mm": 20.0,
         "sensor_width_mm": 36.0,
+        "hide_items": [
+          {
+            "name": "IMG_SEQUENCE_DASHCAM_GOING_IN",
+            "pos": [
+              -1.2213,
+              0.5183,
+              1.1614
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_DASHCAM_IN",
+            "pos": [
+              -1.3182,
+              1.169,
+              0.0049
+            ]
+          }
+        ],
         "look": {
           "zoom_in": 2.0,
           "zoom_out": 1.0
@@ -1813,7 +2237,7 @@
           {
             "name": "IMG_SEQUENCE_DASHCAM_IN",
             "pos": [
-              -1.1257,
+              -1.3182,
               1.169,
               0.0049
             ]
@@ -1840,6 +2264,14 @@
               -1.6765,
               0.6274,
               0.7004
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_DRIVER_CAM",
+            "pos": [
+              -1.2548,
+              1.0558,
+              -0.5079
             ]
           }
         ]
@@ -1935,6 +2367,71 @@
             ]
           }
         ]
+      },
+      {
+        "name": "DRIVERCAM",
+        "position": [
+          -1.3148,
+          1.0558,
+          -0.5079
+        ],
+        "target": [
+          -1.7425,
+          0.7968,
+          -0.502
+        ],
+        "lock": "zoom_pan",
+        "pivot_src": "auto",
+        "transition": "dip",
+        "fly_duration": 1.2,
+        "ease_in": false,
+        "ease_out": true,
+        "dip_duration": 0.4,
+        "hide_hotspot_dist": 0.0,
+        "hide_image_dist": 0.0,
+        "default": false,
+        "focal_length_mm": 11.0,
+        "sensor_width_mm": 36.0,
+        "hide_items": [
+          {
+            "name": "IMG_SEQUENCE_DASHCAM_GOING_IN",
+            "pos": [
+              -1.2213,
+              0.5183,
+              1.1614
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_DRIVER_CAM",
+            "pos": [
+              -1.2548,
+              1.0558,
+              -0.5079
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_FREECAM",
+            "pos": [
+              -1.6765,
+              0.6274,
+              0.7004
+            ]
+          },
+          {
+            "name": "IMG_SEQUENCE_LAST_ROW",
+            "pos": [
+              2.4311,
+              1.2867,
+              0.6467
+            ]
+          }
+        ],
+        "look": {
+          "zoom_in": 2.0,
+          "zoom_out": 1.0,
+          "yaw_limit_deg": 45.0,
+          "pitch_limit_deg": 45.0
+        }
       }
     ],
     "cinematic": {
